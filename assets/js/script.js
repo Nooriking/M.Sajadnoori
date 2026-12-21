@@ -134,6 +134,21 @@ for (let i = 0; i < formInputs.length; i++) {
   });
 }
 
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  const formData = new FormData(form);
+  const subject = `Portfolio contact from ${formData.get("fullname")}`;
+  const body = [
+    `Name: ${formData.get("fullname")}`,
+    `Email: ${formData.get("email")}`,
+    "",
+    formData.get("message"),
+  ].join("\n");
+
+  window.location.href = `mailto:mohammadsajadnoori3@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+});
+
 
 
 // page navigation variables
