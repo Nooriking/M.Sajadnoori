@@ -1,0 +1,50 @@
+[
+  {
+    "id": "zuha-erp", "category": "erp",
+    "en": ["Zuha Perfume ERP", "I designed and built a Laravel and MySQL system for a perfume retailer. It brings stock records, sales and reporting together so staff can review what sold and what remains in inventory."],
+    "fa": ["سیستم ERP عطر زُها", "برای فروشگاه عطر زُها با Laravel و MySQL سیستمی ساختم که موجودی، فروش و گزارش‌ها را یک‌جا مدیریت می‌کند. کارکنان می‌توانند فروش هر عطر و مقدار باقی‌ماندهٔ آن را بررسی کنند."],
+    "url": "", "image": ""
+  },
+  {
+    "id": "zuha-shop", "category": "web",
+    "en": ["Zuha Perfume Online Store", "An e-commerce website for Zuha Perfume. The customer-facing storefront presents the perfume collection online, alongside a separate ERP project for the retail team."],
+    "fa": ["فروشگاه آنلاین عطر زُها", "این وب‌سایت مجموعهٔ عطرهای زُها را برای خرید آنلاین به مشتریان معرفی می‌کند. در کنار فروشگاه، یک سیستم جداگانه برای مدیریت فروش و موجودی تیم زُها ساختم."],
+    "url": "", "image": ""
+  },
+  {
+    "id": "afg-lottery", "category": "software",
+    "en": ["AFG Lottery Management", "I built a management system with modules for users, tickets and reports. The team can manage participant records and review ticket information in one application."],
+    "fa": ["مدیریت قرعه‌کشی AFG", "برای مدیریت قرعه‌کشی سیستمی با سه بخش کاربران، تکت‌ها و گزارش‌ها ساختم. تیم اجرایی می‌تواند اطلاعات اشتراک‌کنندگان و تکت‌ها را در یک برنامه بررسی کند."],
+    "url": "", "image": ""
+  },
+  {
+    "id": "dunya-erp", "category": "erp",
+    "en": ["Dunya-e Moaser ERP", "I contributed to the development of an ERP system for Dunya-e Moaser, supporting the organization’s day-to-day operations and the management of internal records."],
+    "fa": ["سیستم ERP دنیای معاصر", "در توسعهٔ سیستم ERP دنیای معاصر همکاری کردم. هدف پروژه سامان‌دهی اطلاعات داخلی و پشتیبانی از کارهای روزمرهٔ سازمان بود."],
+    "url": "", "image": ""
+  },
+  {
+    "id": "afg-golden", "category": "web",
+    "en": ["AFG Golden Services", "Website development for AFG Golden Services."],
+    "fa": ["وب‌سایت AFG Golden Services", "توسعهٔ وب‌سایت برای شرکت AFG Golden Services."],
+    "url": "", "image": ""
+  },
+  {
+    "id": "identity", "category": "logo",
+    "en": ["Logos & Visual Identity", "My identity work includes logo concepts, typography and color palettes. I also design coordinated social media graphics so each brand stays recognizable across posts."],
+    "fa": ["لوگو و هویت بصری", "برای برندها لوگو طراحی می‌کنم و ترکیب رنگ و تایپوگرافی متناسب با آن را انتخاب می‌کنم. طرح‌های شبکه‌های اجتماعی را هم با همان هویت بصری می‌سازم."],
+    "url": "", "image": ""
+  },
+  {
+    "id": "motion", "category": "video",
+    "en": ["Video & Motion Design", "I create promotional videos and motion graphics for digital campaigns. My video collection is on Pinterest."],
+    "fa": ["ویدیو و موشن گرافیک", "برای کمپین‌های دیجیتال ویدیوهای تبلیغاتی و موشن گرافیک می‌سازم. مجموعهٔ ویدیوهایم در پینترست است."],
+    "url": "", "image": ""
+  },
+  {
+    "id": "apps", "category": "mobile",
+    "en": ["Mobile Applications", "Project details and mobile app previews will be added here."],
+    "fa": ["اپلیکیشن‌های موبایل", "جزئیات و تصاویر اپلیکیشن‌های موبایل به‌زودی این‌جا اضافه می‌شوند."],
+    "url": "", "image": ""
+  }
+]
