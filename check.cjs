@@ -62,12 +62,17 @@ async function test(){
       })
       document.querySelector('[data-filter]').click()
       document.documentElement.style.scrollBehavior='auto'
-      const slides=document.querySelector('.slides')
-      slides.style.scrollBehavior='auto'
-      document.querySelector('.controls button:last-child').click()
-      if(Math.abs(Math.abs(slides.scrollLeft)-slides.clientWidth)>2)throw Error('Slider')
-      document.querySelector('.controls button').click()
-      if(Math.abs(slides.scrollLeft)>2)throw Error('Previous slide')
+      if(document.querySelector('.portrait').getBoundingClientRect().bottom>document.querySelector('h1').getBoundingClientRect().top)throw Error('Portrait order')
+      for(const id of ['work','services','reviews']){
+        const track=document.querySelector('#'+id+' .track')
+        track.style.scrollBehavior='auto'
+        const [prev,next]=track.nextElementSibling.querySelectorAll('button')
+        const step=track.children[1].offsetLeft-track.children[0].offsetLeft
+        next.click()
+        if(!step || Math.abs(track.scrollLeft-step)>2)throw Error(id+' next')
+        prev.click()
+        if(Math.abs(track.scrollLeft)>2)throw Error(id+' previous')
+      }
       return [document.documentElement.lang,document.documentElement.scrollWidth-document.documentElement.clientWidth,ok,document.images[0].naturalWidth]
     })()`,returnByValue:true})
     if(result.exceptionDetails)throw Error(result.exceptionDetails.exception?.description||JSON.stringify(result.exceptionDetails))

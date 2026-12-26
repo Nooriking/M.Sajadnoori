@@ -320,3 +320,30 @@ figcaption{font-weight:700}
   .intro .btn{padding-inline:10px;font-size:13px}
   .filters button{font-size:13px}
 }
+
+/* Profile */
+.hero{display:flex;flex-direction:column;align-items:center;gap:0;padding-top:18px}
+.hero .portrait{width:min(51vw,31svh,288px)}
+.hero .intro{text-align:center;padding:0 0 32px;width:100%}
+.hero .intro h1,html[dir=rtl] .hero .intro h1{font-size:min(14vw,94px);line-height:1.15;margin:14px 0 8px}
+.hero .intro p{margin-bottom:10px;text-wrap:balance}
+.hero .intro small,.hero .links{justify-content:center}
+.hero .intro small{gap:8px;margin-bottom:20px}
+
+/* Swipeable collections */
+.track{min-width:0;overscroll-behavior-x:contain}
+.track:not(.slides){
+  grid-column:1/-1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;
+  scrollbar-width:none;gap:18px;padding-block:6px;--visible:3
+}
+.track:not(.slides)>*{
+  flex:0 0 calc((100% + 18px)/var(--visible) - 18px);
+  min-width:0;scroll-snap-align:start;overflow-wrap:anywhere
+}
+.track>*:focus-visible{outline:3px solid var(--sea);outline-offset:-3px}
+.track+.controls{justify-content:center;margin-top:10px}
+.track:not(.slides)+.controls{grid-column:1/-1}
+.controls output{font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:no-preference){.track{scroll-behavior:smooth}}
+@media(max-width:960px){.track:not(.slides){--visible:2}}
+@media(max-width:600px){.track:not(.slides){--visible:1}}

@@ -157,35 +157,40 @@ ${art(p,fa?'../':'./')}<div><small>${label(p.category)} ${detail?'↗':''}</smal
     ['2021 – 2024',t('Kabul University','دانشگاه کابل'),t('Bachelor’s degree in Computer Science','لیسانس کمپیوتر ساینس')]
   ]
   page('',name+' | '+t('Brand Designer & Software Engineer in Kabul, Afghanistan','طراح گرافیک و مهندس نرم‌افزار در کابل، افغانستان'),desc,`
-<section class="hero"><div class="intro">
-<small>${t('Personal portfolio','پورتفولیوی شخصی')} <i></i> ${t('Kabul, Afghanistan','کابل، افغانستان')}</small>
-<h1 aria-label="${name}">${t('Sajad','سجاد')}<br><span>${t('Noori','نوری')}</span><b>.</b></h1>
-<p>${role}</p>
-<div class="links"><a class="btn" href="#work">${t('View projects','دیدن نمونه‌کارها')} ↓</a>
-<a class="btn outline" download="Mohammad-Sajad-Noori-CV.pdf" href="${fa?'../':'./'}Mohammad%20Sajad%20Noori%20-%20CV%20(2).pdf">${t('Download CV','دانلود رزومه')} ↓</a></div></div>
+<section class="hero">
 <div class="portrait"><img src="${fa?'../':'./'}${photo}" width="1083" height="1452" alt="${name}">
 <svg class="code" aria-hidden="true" viewBox="0 0 80 64"><rect x="3" y="3" width="74" height="58" rx="7"/><path d="M3 16H77M11 10h1m6 0h1m6 0h1M28 29l-10 9 10 9M52 29l10 9-10 9M44 25l-8 26"/></svg>
 <svg class="pen" aria-hidden="true" viewBox="0 0 64 64"><path d="M5 5l40 9 8 23-16 16-23-8ZM5 5l19 19M33 57l24-24 5 5-24 24Z"/><circle cx="28" cy="28" r="6"/></svg>
-</div></section>
+</div><div class="intro">
+<h1 aria-label="${name}">${t('Sajad','سجاد')} <span>${t('Noori','نوری')}</span><b>.</b></h1>
+<p>${role}</p>
+<small>${t('Personal portfolio','پورتفولیوی شخصی')} <i></i> ${t('Kabul, Afghanistan','کابل، افغانستان')}</small>
+<div class="links"><a class="btn" href="#work">${t('View projects','دیدن نمونه‌کارها')} ↓</a>
+<a class="btn outline" download="Mohammad-Sajad-Noori-CV.pdf" href="${fa?'../':'./'}Mohammad%20Sajad%20Noori%20-%20CV%20(2).pdf">${t('Download CV','دانلود رزومه')} ↓</a></div></div>
+</section>
+
+
+
 <section id="work"><small>01 / ${sections.work}</small><h2>${t('Selected work','نمونه‌کارهای منتخب')}</h2>
 <div class="links filters" hidden><button aria-pressed="true" data-filter="all">${t('All','همه')}</button>${Object.keys(categories).map(k=>`<button aria-pressed="false" data-filter="${k}">${label(k)}</button>`).join('')}</div>
-<div class="grid">${cards}</div></section>
+<div class="grid track" tabindex="0" role="group" aria-label="${sections.work}">${cards}</div></section>
 <section id="about"><small>02 / ${sections.about}</small><h2>${t('From code to visual identity','از کدنویسی تا هویت بصری')}</h2>
 <p>${t('I’m Mohammad Sajad Noori, a graphic designer and software engineer in Kabul, Afghanistan. My design work covers','من محمد سجاد نوری، دیزاینر گرافیک و مهندس نرم‌افزار در کابل، افغانستان هستم. در کنار توسعهٔ وب، روی')} <a href="projects/identity/index.html">${t('logo design and brand identity','طراحی لوگو و هویت بصری')}</a>${t(', social media graphics and motion design.','، گرافیک شبکه‌های اجتماعی و موشن گرافیک کار می‌کنم.')}</p>
 <p>${t('I’m a computer science graduate from Kabul University. My work spans PHP and JavaScript development, database design and visual communication. At Zuha Perfume, that meant working on both the online shop and the system behind the sales counter.','فارغ‌التحصیل کمپیوتر ساینس دانشگاه کابل هستم. در زمینهٔ برنامه‌نویسی با PHP و JavaScript، طراحی دیتابیس و ارتباطات بصری کار می‌کنم. برای عطر زُها هم روی فروشگاه آنلاین کار کردم و هم روی سیستمی که تیم فروش هر روز با آن کار می‌کند.')}</p></section>
 <div class="tools" dir="ltr">Laravel · React · MySQL · Node.js · Figma · Illustrator</div>
 <section class="services" id="services"><small>03 / ${sections.services}</small><h2>${t('What I do','چطور می‌توانم کمک کنم؟')}</h2>
+<div class="track" tabindex="0" role="group" aria-label="${sections.services}">
 ${[
  t('Websites, online shops and mobile applications','وب‌سایت، فروشگاه آنلاین و اپلیکیشن موبایل'),
  t('ERP systems for inventory, sales and reporting','سیستم‌های مدیریت موجودی، فروش و گزارش‌دهی'),
  t('Logos, brand guidelines and motion graphics','لوگو، راهنمای هویت بصری و موشن گرافیک'),
  t('Workflow automation with n8n and AI tools','خودکارسازی کارهای تکراری با n8n و ابزارهای هوش مصنوعی')
-].map((x,i)=>`<div class="service"><small dir="ltr">0${i+1}</small><h3>${x}</h3></div>`).join('')}</section>
+].map((x,i)=>`<div class="service"><small dir="ltr">0${i+1}</small><h3>${x}</h3></div>`).join('')}</div></section>
 <section id="experience"><small>04 / ${sections.experience}</small><h2>${t('Experience & education','سوابق کاری و تحصیلات')}</h2>
 ${jobs.map(([year,company,job])=>`<div class="row"><small dir="ltr">${year}</small><h3>${company}</h3><span>${job}</span></div>`).join('')}</section>
 <section class="reviews" id="reviews"><small>${t('Client feedback','نظر مشتریان')}</small><h2>${t('Testimonials','دیدگاه مشتریان')}</h2>
-<div class="slides" tabindex="0" aria-label="${sections.reviews}">${reviews.map(([author,quote])=>`<figure lang="en" dir="ltr"><blockquote>${esc(quote)}</blockquote><figcaption>${esc(author)}</figcaption></figure>`).join('')}</div>
-<div class="controls" hidden><button aria-label="${t('Previous','قبلی')}">${t('←','→')}</button><output></output><button aria-label="${t('Next','بعدی')}">${t('→','←')}</button></div></section>
+<div class="slides track" role="group" tabindex="0" aria-label="${sections.reviews}">${reviews.map(([author,quote])=>`<figure lang="en" dir="ltr"><blockquote>${esc(quote)}</blockquote><figcaption>${esc(author)}</figcaption></figure>`).join('')}</div>
+<div class="controls" hidden><button aria-label="${t('Previous','قبلی')}">${t('←','→')}</button><output dir="ltr"></output><button aria-label="${t('Next','بعدی')}">${t('→','←')}</button></div></section>
 <section id="notes"><small>05 / ${sections.notes}</small><h2>${t('Project notes','یادداشت‌های پروژه‌ها')}</h2>
 <details><summary>${t('Designing an ERP for a perfume retailer','طراحی سیستم ERP برای فروشگاه عطر')}</summary><p>${t('For Zuha Perfume, I started with three questions. What is in stock? What sold today? What does the owner need to see at closing time? These questions shaped the inventory, sales and reporting modules. A useful test is to follow one perfume through all three views and check that the numbers agree.','برای عطر زُها سه پرسش مهم بود. چه مقدار عطر در انبار داریم؟ امروز چه فروختیم؟ مدیر فروشگاه در پایان روز به چه گزارشی نیاز دارد؟ این پرسش‌ها مبنای سه بخش موجودی، فروش و گزارش‌ها هستند. برای آزمایش سیستم می‌توان یک عطر را در هر سه بخش دنبال کرد و ارقام را تطبیق داد.')}</p></details>
 <details><summary>${t('Where brand design meets software','وقتی طراحی برند و نرم‌افزار به هم می‌رسند')}</summary><p>${t('A brand color can work well on packaging and still make a button hard to read. When designing a store, I check the palette on the smallest product card first. The name, price and purchase action should remain easy to distinguish even when the logo is out of view.','رنگی که روی بسته‌بندی زیباست، شاید خواندن متن یک دکمه را دشوار کند. هنگام طراحی فروشگاه، ترکیب رنگ را روی کوچک‌ترین کارت محصول بررسی می‌کنم. نام، قیمت و دکمهٔ خرید باید حتی وقتی لوگو دیده نمی‌شود به آسانی قابل تشخیص باشند.')}</p></details></section>
@@ -196,23 +201,55 @@ for (const button of filters.children) {
   const count=document.querySelectorAll(key==='all'?'.card':'.card[data-type="'+key+'"]').length
   button.append(' · '+count.toLocaleString(document.documentElement.lang))
 }
-const slides=document.querySelector('.slides')
-const controls=document.querySelector('.controls')
-controls.hidden=false
-const current=()=>Math.round(Math.abs(slides.scrollLeft)/slides.clientWidth)
-const update=()=>controls.querySelector('output').textContent=(current()+1)+' / '+slides.children.length
-slides.onscroll=update
-update()
-controls.querySelectorAll('button').forEach((button,i)=>button.onclick=()=>{
-  const index=(current()+(i?1:-1)+slides.children.length)%slides.children.length
-  slides.children[index].scrollIntoView({block:'nearest',inline:'start'})
-})
+const rtl=document.documentElement.dir==='rtl'
+const format=new Intl.NumberFormat(document.documentElement.lang)
+const template=document.querySelector('.reviews .controls')
+function carousel(track) {
+  const controls=track.matches('.slides')?template:template.cloneNode(true)
+  track.after(controls)
+  const [prev,next]=controls.querySelectorAll('button')
+  const counter=controls.querySelector('output')
+  let step=1, last=0
+  const current=()=>Math.min(last,Math.round(Math.abs(track.scrollLeft)/step))
+  function update(){
+    const value=format.format(current()+1)+' / '+format.format(last+1)
+    if(counter.value!==value)counter.value=value
+  }
+  function measure(){
+    const item=track.querySelector(':scope > :not([hidden])')
+    step=item?item.getBoundingClientRect().width+(parseFloat(getComputedStyle(track).columnGap)||0):1
+    last=Math.round((track.scrollWidth-track.clientWidth)/step)
+    controls.hidden=!last
+    update()
+  }
+  function go(index){
+    const target=(index+last+1)%(last+1)
+    track.scrollTo({left:(rtl?-1:1)*target*step})
+  }
+  prev.onclick=()=>go(current()-1)
+  next.onclick=()=>go(current()+1)
+  track.onkeydown=e=>{
+    if(e.key!=='ArrowLeft' && e.key!=='ArrowRight')return
+    e.preventDefault()
+    go(current()+((e.key==='ArrowRight')!==rtl?1:-1))
+  }
+  track.addEventListener('scroll',update,{passive:true})
+  new ResizeObserver(measure).observe(track)
+  measure()
+  return measure
+}
+const projects=document.querySelector('#work .track')
+const refreshProjects=carousel(projects)
+carousel(document.querySelector('#services .track'))
+carousel(document.querySelector('.slides'))
 filters.hidden = false
 filters.onclick = event => {
   const selected = event.target.dataset.filter
   if (!selected) return
   for (const button of filters.children) button.setAttribute('aria-pressed', button === event.target)
   for (const card of document.querySelectorAll('[data-type]')) card.hidden = selected !== 'all' && card.dataset.type !== selected
+  projects.scrollTo({left:0,behavior:'instant'})
+  refreshProjects()
 }
 </script>`,{'@type':'ProfilePage',mainEntity:person})
 }

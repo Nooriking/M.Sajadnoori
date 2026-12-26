@@ -49,19 +49,23 @@ matchMedia('(max-width:960px)').addEventListener('change',closeMenu)
 <a class="whatsapp" href="https://wa.me/93744442863" target="_blank" rel="noopener" title="WhatsApp" aria-label="پیام در واتس‌اپ">
 <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M4.8 23A13 13 0 1 1 10 28L3 30Z"/><path fill="currentColor" d="M11 9q-4 3-1 8 3 5 10 7 4 0 4-4l-5-2-2 2q-4-2-5-5l2-2-2-4z"/></svg></a>
 <main class="wrap" id="home">
-<section class="hero"><div class="intro">
-<small>پورتفولیوی شخصی <i></i> کابل، افغانستان</small>
-<h1 aria-label="محمد سجاد نوری">سجاد<br><span>نوری</span><b>.</b></h1>
-<p>مهندس نرم‌افزار و طراح برند</p>
-<div class="links"><a class="btn" href="#work">دیدن نمونه‌کارها ↓</a>
-<a class="btn outline" download="Mohammad-Sajad-Noori-CV.pdf" href="../Mohammad%20Sajad%20Noori%20-%20CV%20(2).pdf">دانلود رزومه ↓</a></div></div>
+<section class="hero">
 <div class="portrait"><img src="../assets/images/sajad.png" width="1083" height="1452" alt="محمد سجاد نوری">
 <svg class="code" aria-hidden="true" viewBox="0 0 80 64"><rect x="3" y="3" width="74" height="58" rx="7"/><path d="M3 16H77M11 10h1m6 0h1m6 0h1M28 29l-10 9 10 9M52 29l10 9-10 9M44 25l-8 26"/></svg>
 <svg class="pen" aria-hidden="true" viewBox="0 0 64 64"><path d="M5 5l40 9 8 23-16 16-23-8ZM5 5l19 19M33 57l24-24 5 5-24 24Z"/><circle cx="28" cy="28" r="6"/></svg>
-</div></section>
+</div><div class="intro">
+<h1 aria-label="محمد سجاد نوری">سجاد <span>نوری</span><b>.</b></h1>
+<p>مهندس نرم‌افزار و طراح برند</p>
+<small>پورتفولیوی شخصی <i></i> کابل، افغانستان</small>
+<div class="links"><a class="btn" href="#work">دیدن نمونه‌کارها ↓</a>
+<a class="btn outline" download="Mohammad-Sajad-Noori-CV.pdf" href="../Mohammad%20Sajad%20Noori%20-%20CV%20(2).pdf">دانلود رزومه ↓</a></div></div>
+</section>
+
+
+
 <section id="work"><small>01 / نمونه‌کارها</small><h2>نمونه‌کارهای منتخب</h2>
 <div class="links filters" hidden><button aria-pressed="true" data-filter="all">همه</button><button aria-pressed="false" data-filter="erp">سیستم‌های ERP</button><button aria-pressed="false" data-filter="web">وب‌سایت</button><button aria-pressed="false" data-filter="software">نرم‌افزار</button><button aria-pressed="false" data-filter="mobile">اپلیکیشن موبایل</button><button aria-pressed="false" data-filter="logo">لوگو و برند</button><button aria-pressed="false" data-filter="video">ویدیو</button></div>
-<div class="grid"><a class="card" data-type="erp" href="projects/zuha-erp/index.html">
+<div class="grid track" tabindex="0" role="group" aria-label="نمونه‌کارها"><a class="card" data-type="erp" href="projects/zuha-erp/index.html">
 <div class="art erp" aria-hidden="true"><svg viewBox="0 0 160 120"><path d="M20 100V20H140V100ZM20 40H140M40 83V66H51V83ZM72 83V55H83V83ZM104 83V48H115V83Z"/></svg></div><div><small>سیستم‌های ERP ↗</small><h3>سیستم ERP عطر زُها</h3></div></a>
 <a class="card" data-type="web" href="projects/zuha-shop/index.html">
 <div class="art web" aria-hidden="true"><svg viewBox="0 0 160 120"><path d="M13 19H147V101H13ZM13 39H147M26 29H29M37 29H40M63 56L46 70L63 84M97 56L114 70L97 84M86 52L74 88"/></svg></div><div><small>وب‌سایت ↗</small><h3>فروشگاه آنلاین عطر زُها</h3></div></a>
@@ -82,12 +86,13 @@ matchMedia('(max-width:960px)').addEventListener('change',closeMenu)
 <p>فارغ‌التحصیل کمپیوتر ساینس دانشگاه کابل هستم. در زمینهٔ برنامه‌نویسی با PHP و JavaScript، طراحی دیتابیس و ارتباطات بصری کار می‌کنم. برای عطر زُها هم روی فروشگاه آنلاین کار کردم و هم روی سیستمی که تیم فروش هر روز با آن کار می‌کند.</p></section>
 <div class="tools" dir="ltr">Laravel · React · MySQL · Node.js · Figma · Illustrator</div>
 <section class="services" id="services"><small>03 / خدمات</small><h2>چطور می‌توانم کمک کنم؟</h2>
-<div class="service"><small dir="ltr">01</small><h3>وب‌سایت، فروشگاه آنلاین و اپلیکیشن موبایل</h3></div><div class="service"><small dir="ltr">02</small><h3>سیستم‌های مدیریت موجودی، فروش و گزارش‌دهی</h3></div><div class="service"><small dir="ltr">03</small><h3>لوگو، راهنمای هویت بصری و موشن گرافیک</h3></div><div class="service"><small dir="ltr">04</small><h3>خودکارسازی کارهای تکراری با n8n و ابزارهای هوش مصنوعی</h3></div></section>
+<div class="track" tabindex="0" role="group" aria-label="خدمات">
+<div class="service"><small dir="ltr">01</small><h3>وب‌سایت، فروشگاه آنلاین و اپلیکیشن موبایل</h3></div><div class="service"><small dir="ltr">02</small><h3>سیستم‌های مدیریت موجودی، فروش و گزارش‌دهی</h3></div><div class="service"><small dir="ltr">03</small><h3>لوگو، راهنمای هویت بصری و موشن گرافیک</h3></div><div class="service"><small dir="ltr">04</small><h3>خودکارسازی کارهای تکراری با n8n و ابزارهای هوش مصنوعی</h3></div></div></section>
 <section id="experience"><small>04 / تجربه</small><h2>سوابق کاری و تحصیلات</h2>
 <div class="row"><small dir="ltr">اکنون</small><h3>Tezhoshan Digit Pro</h3><span>توسعهٔ نرم‌افزار و طراحی گرافیک</span></div><div class="row"><small dir="ltr">2025 – 2026</small><h3>Dunya-e Moaser</h3><span>طراح گرافیک و موشن</span></div><div class="row"><small dir="ltr">2024 – 2025</small><h3>X-Technologies</h3><span>طراح گرافیک</span></div><div class="row"><small dir="ltr">2023 – 2024</small><h3>Haqiqat Educational Center</h3><span>مدرس طراحی گرافیک</span></div><div class="row"><small dir="ltr">2021 – 2024</small><h3>دانشگاه کابل</h3><span>لیسانس کمپیوتر ساینس</span></div></section>
 <section class="reviews" id="reviews"><small>نظر مشتریان</small><h2>دیدگاه مشتریان</h2>
-<div class="slides" tabindex="0" aria-label="نظرات"><figure lang="en" dir="ltr"><blockquote>Mohammad delivered exceptional work on our digital project. His combination of technical skill and design sense made the final product both functional and visually impressive.</blockquote><figcaption>Dr. Hamid Reza Khwaja Zada</figcaption></figure><figure lang="en" dir="ltr"><blockquote>Working with Mohammad was a great experience. He understood our requirements quickly and delivered a reliable, well-designed solution on time.</blockquote><figcaption>Eng. Abdul Bashir Rasooli</figcaption></figure><figure lang="en" dir="ltr"><blockquote>Mohammad created a strong brand identity for our business. His attention to detail and creative vision exceeded our expectations.</blockquote><figcaption>Murtaza Aurmar</figcaption></figure><figure lang="en" dir="ltr"><blockquote>Professional, creative, and reliable. Mohammad's design work helped elevate our organization's visual presence significantly.</blockquote><figcaption>Khayam Nabi Zada</figcaption></figure><figure lang="en" dir="ltr"><blockquote>Mohammad built our lottery management system with great precision. The system is fast, reliable, and easy to use.</blockquote><figcaption>Rahim Skit</figcaption></figure><figure lang="en" dir="ltr"><blockquote>Mohammad's professionalism and technical expertise made our project a success. He delivered on time and exceeded our expectations.</blockquote><figcaption>Fayaz Iftikhar</figcaption></figure></div>
-<div class="controls" hidden><button aria-label="قبلی">→</button><output></output><button aria-label="بعدی">←</button></div></section>
+<div class="slides track" role="group" tabindex="0" aria-label="نظرات"><figure lang="en" dir="ltr"><blockquote>Mohammad delivered exceptional work on our digital project. His combination of technical skill and design sense made the final product both functional and visually impressive.</blockquote><figcaption>Dr. Hamid Reza Khwaja Zada</figcaption></figure><figure lang="en" dir="ltr"><blockquote>Working with Mohammad was a great experience. He understood our requirements quickly and delivered a reliable, well-designed solution on time.</blockquote><figcaption>Eng. Abdul Bashir Rasooli</figcaption></figure><figure lang="en" dir="ltr"><blockquote>Mohammad created a strong brand identity for our business. His attention to detail and creative vision exceeded our expectations.</blockquote><figcaption>Murtaza Aurmar</figcaption></figure><figure lang="en" dir="ltr"><blockquote>Professional, creative, and reliable. Mohammad's design work helped elevate our organization's visual presence significantly.</blockquote><figcaption>Khayam Nabi Zada</figcaption></figure><figure lang="en" dir="ltr"><blockquote>Mohammad built our lottery management system with great precision. The system is fast, reliable, and easy to use.</blockquote><figcaption>Rahim Skit</figcaption></figure><figure lang="en" dir="ltr"><blockquote>Mohammad's professionalism and technical expertise made our project a success. He delivered on time and exceeded our expectations.</blockquote><figcaption>Fayaz Iftikhar</figcaption></figure></div>
+<div class="controls" hidden><button aria-label="قبلی">→</button><output dir="ltr"></output><button aria-label="بعدی">←</button></div></section>
 <section id="notes"><small>05 / نوشته‌ها</small><h2>یادداشت‌های پروژه‌ها</h2>
 <details><summary>طراحی سیستم ERP برای فروشگاه عطر</summary><p>برای عطر زُها سه پرسش مهم بود. چه مقدار عطر در انبار داریم؟ امروز چه فروختیم؟ مدیر فروشگاه در پایان روز به چه گزارشی نیاز دارد؟ این پرسش‌ها مبنای سه بخش موجودی، فروش و گزارش‌ها هستند. برای آزمایش سیستم می‌توان یک عطر را در هر سه بخش دنبال کرد و ارقام را تطبیق داد.</p></details>
 <details><summary>وقتی طراحی برند و نرم‌افزار به هم می‌رسند</summary><p>رنگی که روی بسته‌بندی زیباست، شاید خواندن متن یک دکمه را دشوار کند. هنگام طراحی فروشگاه، ترکیب رنگ را روی کوچک‌ترین کارت محصول بررسی می‌کنم. نام، قیمت و دکمهٔ خرید باید حتی وقتی لوگو دیده نمی‌شود به آسانی قابل تشخیص باشند.</p></details></section>
@@ -98,23 +103,55 @@ for (const button of filters.children) {
   const count=document.querySelectorAll(key==='all'?'.card':'.card[data-type="'+key+'"]').length
   button.append(' · '+count.toLocaleString(document.documentElement.lang))
 }
-const slides=document.querySelector('.slides')
-const controls=document.querySelector('.controls')
-controls.hidden=false
-const current=()=>Math.round(Math.abs(slides.scrollLeft)/slides.clientWidth)
-const update=()=>controls.querySelector('output').textContent=(current()+1)+' / '+slides.children.length
-slides.onscroll=update
-update()
-controls.querySelectorAll('button').forEach((button,i)=>button.onclick=()=>{
-  const index=(current()+(i?1:-1)+slides.children.length)%slides.children.length
-  slides.children[index].scrollIntoView({block:'nearest',inline:'start'})
-})
+const rtl=document.documentElement.dir==='rtl'
+const format=new Intl.NumberFormat(document.documentElement.lang)
+const template=document.querySelector('.reviews .controls')
+function carousel(track) {
+  const controls=track.matches('.slides')?template:template.cloneNode(true)
+  track.after(controls)
+  const [prev,next]=controls.querySelectorAll('button')
+  const counter=controls.querySelector('output')
+  let step=1, last=0
+  const current=()=>Math.min(last,Math.round(Math.abs(track.scrollLeft)/step))
+  function update(){
+    const value=format.format(current()+1)+' / '+format.format(last+1)
+    if(counter.value!==value)counter.value=value
+  }
+  function measure(){
+    const item=track.querySelector(':scope > :not([hidden])')
+    step=item?item.getBoundingClientRect().width+(parseFloat(getComputedStyle(track).columnGap)||0):1
+    last=Math.round((track.scrollWidth-track.clientWidth)/step)
+    controls.hidden=!last
+    update()
+  }
+  function go(index){
+    const target=(index+last+1)%(last+1)
+    track.scrollTo({left:(rtl?-1:1)*target*step})
+  }
+  prev.onclick=()=>go(current()-1)
+  next.onclick=()=>go(current()+1)
+  track.onkeydown=e=>{
+    if(e.key!=='ArrowLeft' && e.key!=='ArrowRight')return
+    e.preventDefault()
+    go(current()+((e.key==='ArrowRight')!==rtl?1:-1))
+  }
+  track.addEventListener('scroll',update,{passive:true})
+  new ResizeObserver(measure).observe(track)
+  measure()
+  return measure
+}
+const projects=document.querySelector('#work .track')
+const refreshProjects=carousel(projects)
+carousel(document.querySelector('#services .track'))
+carousel(document.querySelector('.slides'))
 filters.hidden = false
 filters.onclick = event => {
   const selected = event.target.dataset.filter
   if (!selected) return
   for (const button of filters.children) button.setAttribute('aria-pressed', button === event.target)
   for (const card of document.querySelectorAll('[data-type]')) card.hidden = selected !== 'all' && card.dataset.type !== selected
+  projects.scrollTo({left:0,behavior:'instant'})
+  refreshProjects()
 }
 </script></main>
 <footer class="wrap" id="contact"><small>06 / تماس</small>
