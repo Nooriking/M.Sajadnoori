@@ -57,9 +57,8 @@ for (const lang of ['en','fa']) {
     const root = '../'.repeat(dir.split('/').length-1) || './'
     const home = path ? root+prefix+'index.html' : ''
     const url = base+dir
-    const save='https://www.pinterest.com/pin/create/button/?'+new URLSearchParams({url,media:base+cover,description:title})
-    const links=Object.entries({LinkedIn:social.LinkedIn,GitHub:social.GitHub,Pinterest:social.Pinterest||save,Facebook:social.Facebook}).map(([network,href])=>{
-      const text=href===save?t('Save to Pinterest','ذخیره در پینترست'):network
+    const links=Object.entries({LinkedIn:social.LinkedIn,GitHub:social.GitHub,Pinterest:'https://www.pinterest.com/business/hub/',Facebook:social.Facebook}).map(([network,href])=>{
+      const text=network
       return `<a href="${esc(href)}" target="_blank" rel="noopener" title="${text}" aria-label="${text}"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="${icons[network]}"/></svg><span>${text}</span></a>`
     }).join('')
     urls.push(url)
@@ -91,7 +90,7 @@ ${fa?`<link rel="preload" href="${root}assets/fonts/Dana-Medium.ttf" as="font" t
 <body>
 <header><div class="wrap top">
 <a class="brand" dir="ltr" href="${home || '#home'}"><strong>SN</strong> Sajad Noori</a>
-<button class="menu" hidden aria-expanded="false" aria-controls="navigation" aria-label="${t('Menu','منو')}"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<button class="menu" hidden aria-expanded="false" aria-controls="navigation" aria-label="${t('Menu','منو')}"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg></button>
 <nav id="navigation" aria-label="${t('Main navigation','منوی اصلی')}">${Object.entries(sections).map(([k,v])=>`<a href="${home}#${k}">${v}</a>`).join('')}</nav>
 <a class="language" lang="${t('fa','en')}" href="${root}${fa?'':'fa/'}${path}index.html">${t('فارسی','English')}</a>
 </div></header>

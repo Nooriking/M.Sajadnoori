@@ -272,8 +272,26 @@ figcaption{font-weight:700}
   html[dir=rtl] .brand{margin-right:0;margin-left:auto}
   .language{order:1;min-height:40px;display:grid;place-items:center;padding:4px 12px}
   .menu{display:grid;place-items:center;order:2;border:0;width:44px;height:44px;padding:0;border-radius:50%;background:var(--ink);color:var(--paper)}
-  .menu[aria-expanded=true] path{d:path("M5 5L19 19M5 19L19 5")}
-  .menu[aria-expanded=false]:not([hidden])+#navigation{display:none}
+  .top{position:relative}
+  .menu path{transform-origin:12px 12px}
+  .menu[aria-expanded=true]{background:var(--sun);color:var(--ink)}
+  .menu[aria-expanded=true] path:first-child{transform:rotate(45deg) translateY(6px)}
+  .menu[aria-expanded=true] path:nth-child(2){opacity:0}
+  .menu[aria-expanded=true] path:last-child{transform:rotate(-45deg) translateY(-6px)}
+  .menu:not([hidden])+#navigation{
+    position:absolute;top:100%;inset-inline:0;padding:12px 16px;
+    background:var(--paper);border:var(--rule);border-radius:16px;
+    box-shadow:0 14px 32px #01406d22;transform-origin:top;
+    overscroll-behavior:contain
+  }
+  .menu[aria-expanded=false]:not([hidden])+#navigation{
+    visibility:hidden;opacity:0;transform:translateY(-10px) scale(.98);pointer-events:none
+  }
+  @media(prefers-reduced-motion:no-preference){
+    .menu,.menu path{transition:transform .24s ease,opacity .18s,color .2s,background-color .2s}
+    .menu:not([hidden])+#navigation{transition:transform .24s ease-out,opacity .2s,visibility 0s}
+    .menu[aria-expanded=false]:not([hidden])+#navigation{transition-delay:0s,0s,.24s}
+  }
   #navigation{order:3;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;max-height:55dvh;overflow:auto;font-size:1rem;text-align:start}
   #navigation a{padding:10px 6px;border-top:var(--rule);min-height:46px}
   html{scroll-padding-top:78px}
@@ -347,3 +365,11 @@ figcaption{font-weight:700}
 @media(prefers-reduced-motion:no-preference){.track{scroll-behavior:smooth}}
 @media(max-width:960px){.track:not(.slides){--visible:2}}
 @media(max-width:600px){.track:not(.slides){--visible:1}}
+
+/* Native cursor hotspots keep clicks aligned at every scroll position. */
+@media (hover:hover) and (pointer:fine) and (forced-colors:none){
+  body{cursor:url("pointer.svg") 4 3,auto}
+  a[href],button,summary,[role=button]{cursor:url("action.svg") 12 12,pointer}
+  p,blockquote,h1,h2,h3{cursor:text}
+  a[href] *,button *,summary *{cursor:inherit}
+}

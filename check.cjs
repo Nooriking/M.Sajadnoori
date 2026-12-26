@@ -51,9 +51,10 @@ async function test(){
       const toggle=document.querySelector('.menu'),nav=document.querySelector('nav')
       if(innerWidth<=960){
         toggle.click()
-        if(!nav.offsetHeight)throw Error('Menu closed')
+        if(!nav.offsetHeight || getComputedStyle(nav).visibility!=='visible')throw Error('Menu closed')
         toggle.click()
-        if(nav.offsetHeight)throw Error('Menu open')
+        await Promise.all(nav.getAnimations().map(a=>a.finished))
+        if(getComputedStyle(nav).visibility!=='hidden')throw Error('Menu open')
       }
       const ok=[...document.querySelectorAll('[data-filter]')].every(b=>{
         b.click()
