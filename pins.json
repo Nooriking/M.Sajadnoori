@@ -29,18 +29,18 @@
     "embed": "1010073022700786140"
   },
   {
-    "id": "pin-x-tech",
-    "category": "logo",
-    "en": [
-      "X Technologies",
-      "A dimensional rendering of the X mark."
-    ],
+    "id": "pin-cola",
+    "image": "assets/pins/pin-cola.jpg",
+    "category": "poster",
     "fa": [
-      "نشان اکس تکنالوژی",
-      "اجرای سه‌بعدی نشان اکس"
+      "سوپر کولا",
+      "پوستر نوشیدنی خنک سوپر کولا"
     ],
-    "image": "assets/pins/pin-x-tech.jpg",
-    "url": "https://www.pinterest.com/pin/e1_AfqPShxz1bVpG_UALSLwl5zarp9obhh2-JJ2i66Ju4UGoYNHC801AA/"
+    "en": [
+      "Super Cola",
+      "Ice Cold Refreshment"
+    ],
+    "url": "https://www.pinterest.com/pin/1010073022696464082/"
   },
   {
     "id": "pin-arvin",
@@ -57,6 +57,20 @@
     "url": "https://www.pinterest.com/pin/e1_AfqPShzHyulvLoTsFNFUW1z1L6_u_Rz0U7UHaLdMec1coYtWgCkeFQ/"
   },
   {
+    "id": "pin-iphone",
+    "image": "assets/pins/pin-iphone.jpg",
+    "category": "poster",
+    "fa": [
+      "آیفون",
+      "پوستر تبلیغاتی آیفون"
+    ],
+    "en": [
+      "iPhone",
+      "iPhone advertising poster"
+    ],
+    "url": "https://www.pinterest.com/pin/1010073022696879707/"
+  },
+  {
     "id": "pin-pixelcode",
     "category": "logo",
     "en": [
@@ -71,32 +85,18 @@
     "url": "https://www.pinterest.com/pin/e1_AfqPShxQKPyiK_wytspdh4qUBctTYv3GBUgw-IOAbIeH3P3-mJGQcg/"
   },
   {
-    "id": "pin-opportunity",
+    "id": "pin-creativity",
+    "image": "assets/pins/pin-creativity.jpg",
     "category": "poster",
-    "en": [
-      "Open the door",
-      "An open door hidden among keyboard keys."
-    ],
     "fa": [
-      "دروازهٔ فرصت",
-      "دروازه‌ای روشن میان کلیدهای کیبورد"
+      "خلاقیت در دیزاین",
+      "پوستر خلاقیت در طراحی گرافیک"
     ],
-    "image": "assets/pins/pin-opportunity.jpg",
-    "url": "https://www.pinterest.com/pin/1010073022697635525/"
-  },
-  {
-    "id": "pin-pencil",
-    "category": "poster",
     "en": [
-      "Pencil and circle",
-      "A study in red, black and negative space."
+      "Creativity in design",
+      "Graphic design poster"
     ],
-    "fa": [
-      "مداد و دایره",
-      "ترکیب سرخ و سیاه با فضای خالی"
-    ],
-    "image": "assets/pins/pin-pencil.jpg",
-    "url": "https://www.pinterest.com/pin/1010073022697810638/"
+    "url": "https://www.pinterest.com/pin/1010073022696808289/"
   },
   {
     "id": "pin-water",
@@ -114,48 +114,6 @@
     "embed": "1010073022700015432"
   },
   {
-    "id": "pin-phd",
-    "category": "poster",
-    "en": [
-      "PhD in Germany",
-      "A graduation cap frames a doorway."
-    ],
-    "fa": [
-      "دکترا در آلمان",
-      "کلاه فارغ‌التحصیلی به شکل دروازه"
-    ],
-    "image": "assets/pins/pin-phd.jpg",
-    "url": "https://www.pinterest.com/pin/e1_AfqPShylzGAy1tQ1gT6N9MGvH5kje29wqfA3xYJzREKuUVChi4fRgA/"
-  },
-  {
-    "id": "pin-hourglass",
-    "category": "poster",
-    "en": [
-      "Time to study",
-      "German architecture inside an hourglass."
-    ],
-    "fa": [
-      "زمان تحصیل",
-      "معماری آلمان در ساعت شنی"
-    ],
-    "image": "assets/pins/pin-hourglass.jpg",
-    "url": "https://www.pinterest.com/pin/e1_AfqPShwK7QRwkyYDRiL99v5SxuuTsmunfG57HADTiB-mQpY4aXfLTw/"
-  },
-  {
-    "id": "pin-marketing",
-    "category": "poster",
-    "en": [
-      "Digital marketing",
-      "One tree illustrates two approaches to marketing."
-    ],
-    "fa": [
-      "بازاریابی دیجیتال",
-      "دو شیوهٔ بازاریابی در دو نیمهٔ درخت"
-    ],
-    "image": "assets/pins/pin-marketing.jpg",
-    "url": "https://www.pinterest.com/pin/e1_AfqPShztLosz_jN9y98rPx_U3WfuZ8FiDEsOD98NvYOVxWpui-Dhjg/"
-  },
-  {
     "id": "pin-tezhoshan",
     "category": "print",
     "en": [
@@ -168,6 +126,20 @@
     ],
     "image": "assets/pins/pin-tezhoshan.jpg",
     "url": "https://www.pinterest.com/pin/1010073022697779026/"
+  },
+  {
+    "id": "pin-friday",
+    "image": "assets/pins/pin-friday.jpg",
+    "category": "poster",
+    "fa": [
+      "جمعه مبارک",
+      "طرح تبریک جمعه"
+    ],
+    "en": [
+      "Jummah Mubarak",
+      "Friday greeting"
+    ],
+    "url": "https://www.pinterest.com/pin/1010073022695842263/"
   },
   {
     "id": "pin-process",
@@ -184,18 +156,18 @@
     "url": "https://www.pinterest.com/pin/e1_AfqPShyx2JicNzqIhR-0Oe5QS3lCiBZe8yY_fZS2Vk-dWQqxTiIogQ/"
   },
   {
-    "id": "pin-noori",
-    "category": "logo",
+    "id": "pin-opportunity",
+    "category": "poster",
     "en": [
-      "Noori Creative",
-      "A preview of the logo as office signage."
+      "Open the door",
+      "An open door hidden among keyboard keys."
     ],
     "fa": [
-      "نوری کریتیو",
-      "نمای نشان برند در فضای دفتر"
+      "دروازهٔ فرصت",
+      "دروازه‌ای روشن میان کلیدهای کیبورد"
     ],
-    "image": "assets/pins/pin-noori.jpg",
-    "url": "https://www.pinterest.com/pin/1010073022697412663/"
+    "image": "assets/pins/pin-opportunity.jpg",
+    "url": "https://www.pinterest.com/pin/1010073022697635525/"
   },
   {
     "id": "pin-marifat",
@@ -210,75 +182,5 @@
     ],
     "image": "assets/pins/pin-marifat.jpg",
     "url": "https://www.pinterest.com/pin/1010073022700752450/"
-  },
-  {
-    "id": "pin-zafar",
-    "category": "poster",
-    "en": [
-      "Taq-e Zafar",
-      "Paghman’s landmark in an editorial composition."
-    ],
-    "fa": [
-      "طاق ظفر",
-      "طاق ظفر پغمان با ترکیب‌بندی تایپوگرافیک"
-    ],
-    "image": "assets/pins/pin-zafar.jpg",
-    "url": "https://www.pinterest.com/pin/1010073022697721804/"
-  },
-  {
-    "id": "pin-balance",
-    "category": "poster",
-    "en": [
-      "Balance",
-      "A figure holds a geometric field of blue."
-    ],
-    "fa": [
-      "تعادل",
-      "تعادل میان پیکر انسان و سطح آبی"
-    ],
-    "image": "assets/pins/pin-balance.jpg",
-    "url": "https://www.pinterest.com/pin/e1_AfqPShwaqhBjfvxAhqz-ARVERzHQ3MCQg-SD0NGEZFpYbi6OwNzvKA/"
-  },
-  {
-    "id": "pin-registration",
-    "category": "poster",
-    "en": [
-      "Marifat enrolment",
-      "A course announcement for the online academy."
-    ],
-    "fa": [
-      "ثبت‌نام معرفت",
-      "اعلان دوره‌های آموزشی آکادمی آنلاین"
-    ],
-    "image": "assets/pins/pin-registration.jpg",
-    "url": "https://www.pinterest.com/pin/1010073022700786573/"
-  },
-  {
-    "id": "pin-china",
-    "category": "poster",
-    "en": [
-      "Study in China",
-      "Landmarks appear inside the lettering."
-    ],
-    "fa": [
-      "تحصیل در چین",
-      "ترکیب بناهای تاریخی و حروف"
-    ],
-    "image": "assets/pins/pin-china.jpg",
-    "url": "https://www.pinterest.com/pin/e1_AfqPShw9WWEC9Gf517XoYr0XK8gvl0nDKoLpNGL_3qOIH_aCNWuj2g/"
-  },
-  {
-    "id": "pin-key",
-    "category": "poster",
-    "en": [
-      "The key to branding",
-      "A key bridges a gap between two cliffs."
-    ],
-    "fa": [
-      "کلید برندینگ",
-      "کلیدی که دو سوی دره را به هم وصل می‌کند"
-    ],
-    "image": "assets/pins/pin-key.jpg",
-    "url": "https://www.pinterest.com/pin/e1_AfqPShzs8A0MheFBPaO4uXjffQLqQlEjdOIsZyXRdyY8LRoL8gXGaw/"
   }
 ]

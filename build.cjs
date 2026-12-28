@@ -174,7 +174,8 @@ ${p.embed ? `<div class="preview">${art(p,fa?'../':'./')}<b aria-hidden="true">�
 
 <section id="work"><small>01 / ${sections.work}</small><h2>${t('Selected work','نمونه‌کارهای منتخب')}</h2>
 <div class="links filters" hidden><button aria-pressed="true" data-filter="all">${t('All','همه')}</button>${Object.keys(categories).map(k=>`<button aria-pressed="false" data-filter="${k}">${label(k)}</button>`).join('')}</div>
-<div class="grid track" tabindex="0" role="group" aria-label="${sections.work}">${cards}</div></section>
+<div class="grid track" tabindex="0" role="group" aria-label="${sections.work}">${cards}</div>
+<p><a class="btn" href="https://www.pinterest.com/mohammadsajadnoori/" target="_blank" rel="noopener noreferrer">${t('View all work on Pinterest','مشاهدهٔ همهٔ نمونه‌کارها در پینترست')} ↗</a></p></section>
 <section id="about"><small>02 / ${sections.about}</small><h2>${t('From code to visual identity','از کدنویسی تا هویت بصری')}</h2>
 <p>${t('I’m Mohammad Sajad Noori, a graphic designer and software engineer in Kabul, Afghanistan. My design work covers','من محمد سجاد نوری، دیزاینر گرافیک و مهندس نرم‌افزار در کابل، افغانستان هستم. در کنار توسعهٔ وب، روی')} <a href="projects/identity/index.html">${t('logo design and brand identity','طراحی لوگو و هویت بصری')}</a>${t(', social media graphics and motion design.','، گرافیک شبکه‌های اجتماعی و موشن گرافیک کار می‌کنم.')}</p>
 <p>${t('I’m a computer science graduate from Kabul University. My work spans PHP and JavaScript development, database design and visual communication. At Zuha Perfume, that meant working on both the online shop and the system behind the sales counter.','فارغ‌التحصیل کمپیوتر ساینس دانشگاه کابل هستم. در زمینهٔ برنامه‌نویسی با PHP و JavaScript، طراحی دیتابیس و ارتباطات بصری کار می‌کنم. برای عطر زُها هم روی فروشگاه آنلاین کار کردم و هم روی سیستمی که تیم فروش هر روز با آن کار می‌کند.')}</p></section>
