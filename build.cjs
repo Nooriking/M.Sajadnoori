@@ -6,7 +6,8 @@ const videos = fs.readFileSync('videos.txt','utf8').split(/\r?\n/)
     return {id:'clip-'+(index+1),category:'video',direct:true,url,image,
       en:[en || 'Video '+(index+1),''],fa:[fa || 'ویدیو '+(index+1),'']}
   })
-const work = require('./work.json').flatMap(p=>p.id==='motion' && videos.length && !p.url && !p.image ? videos : [p])
+const pins = require('./pins.json')
+const work = require('./work.json').flatMap(p=>p.id==='motion' && !p.url && !p.image ? [...pins,...videos] : [p])
 const base = 'https://nooriking.github.io/M.Sajadnoori/'
 const photo = 'assets/images/sajad.png'
 const email = 'mohammadsajadnoori3@gmail.com'
@@ -18,6 +19,7 @@ const icons={
   Pinterest:'M9 23c-.6-2-.2-4 .2-5.8l1-4.3c-1-2.2-.3-5.5 1.8-5.5 1.4 0 1.8 1.3 1.4 2.8l-1 3.6c-.5 2.8 4.8 3.8 5.2-3.2.3-7.6-11.9-7.3-11.9.2 0 1.6.7 2.5 1.2 3l-.6 2.1C1 13.8 2 2 12.3 2c11.2 0 10.2 16.6 2 16.6-1.4 0-2.5-.7-3-1.4C11 19 10.5 21.3 9 23'
 }
 const categories = {
+  poster:['Posters','پوسترها'], print:['Print & infographics','چاپ و اینفوگرافیک'],
   erp:['ERP','سیستم‌های ERP'], web:['Websites','وب‌سایت'], software:['Software','نرم‌افزار'],
   mobile:['Mobile apps','اپلیکیشن موبایل'], logo:['Logos & branding','لوگو و برند'], video:['Video','ویدیو']
 }
@@ -57,7 +59,7 @@ for (const lang of ['en','fa']) {
     const root = '../'.repeat(dir.split('/').length-1) || './'
     const home = path ? root+prefix+'index.html' : ''
     const url = base+dir
-    const links=Object.entries({LinkedIn:social.LinkedIn,GitHub:social.GitHub,Pinterest:'https://www.pinterest.com/business/hub/',Facebook:social.Facebook}).map(([network,href])=>{
+    const links=Object.entries({LinkedIn:social.LinkedIn,GitHub:social.GitHub,Pinterest:'https://www.pinterest.com/mohammadsajadnoori/',Facebook:social.Facebook}).map(([network,href])=>{
       const text=network
       return `<a href="${esc(href)}" target="_blank" rel="noopener" title="${text}" aria-label="${text}"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="${icons[network]}"/></svg><span>${text}</span></a>`
     }).join('')
@@ -142,11 +144,11 @@ ${links}
     if(detail) page(path,(identity?t('Logo & Brand Identity Design in Kabul','طراحی لوگو و هویت بصری در کابل'):p[lang][0])+' | '+name,p[lang][1],`<section class="detail">
 <a href="../../index.html#work">↩ ${sections.work}</a>
 <h1>${title}</h1><small>${label(p.category)}</small>
-${art(p,fa?'../../../':'../../')}<p>${summary}</p>${external}${designStory}</section>`,
+${p.embed ? `<iframe class="pin-player" title="${title}" src="https://assets.pinterest.com/ext/embed.html?id=${esc(p.embed)}" allowfullscreen></iframe>` : art(p,fa?'../../../':'../../')}<p>${summary}</p>${external}${designStory}</section>`,
     {'@type':'CreativeWork',name:p[lang][0],description:p[lang][1],creator:person},p.image||photo)
     const tag=detail?'a':'article'
     return `<${tag} class="card" data-type="${p.category}" ${detail?`href="${path}index.html"`:''}>
-${art(p,fa?'../':'./')}<div><small>${label(p.category)} ${detail?'↗':''}</small><h3>${title}</h3>${detail?'':`<p>${summary}</p>`}</div></${tag}>`
+${p.embed ? `<div class="preview">${art(p,fa?'../':'./')}<b aria-hidden="true">▶</b></div>` : art(p,fa?'../':'./')}<div><small>${label(p.category)} ${detail?'↗':''}</small><h3>${title}</h3>${detail?'':`<p>${summary}</p>`}</div></${tag}>`
   }).join('\n')
   const jobs=[
     [t('Present','اکنون'),'Tezhoshan Digit Pro',t('Software development & graphic design','توسعهٔ نرم‌افزار و طراحی گرافیک')],

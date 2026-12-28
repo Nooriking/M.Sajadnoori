@@ -373,3 +373,7 @@ figcaption{font-weight:700}
   p,blockquote,h1,h2,h3{cursor:text}
   a[href] *,button *,summary *{cursor:inherit}
 }
+
+.card .cover[src*=pins]{object-fit:contain;aspect-ratio:1;background:#e7f3f4}
+.detail .cover[src*=pins]{max-height:80vh;object-fit:contain;background:transparent}
+.pin-player{display:block;width:min(100%,360px);height:610px;border:0;margin:24px auto}
