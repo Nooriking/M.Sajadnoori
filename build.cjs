@@ -29,6 +29,7 @@ const categories = {
 }
 const designTypes = new Set(['poster','print','logo','video','tips'])
 const {contactForm,feedbackForm} = require('./portfolio-forms.cjs')
+const {achievementSection,learningSection} = require('./achievements.cjs')
 const drawings = {
   tips:'M27 18H133V102H27ZM45 38H115M45 56H90M45 74H110',
   erp:'M20 100V20H140V100ZM20 40H140M40 83V66H51V83ZM72 83V55H83V83ZM104 83V48H115V83Z',
@@ -104,7 +105,7 @@ ${path?'':`<script defer src="${root}assets/js/contact.js"></script>`}
 <header><div class="wrap top">
 <a class="brand" dir="ltr" href="${home || '#home'}"><strong>SN</strong> Sajad Noori</a>
 <button class="menu" hidden aria-expanded="false" aria-controls="navigation" aria-label="${t('Menu','منو')}"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg></button>
-<nav id="navigation" aria-label="${t('Main navigation','منوی اصلی')}">${Object.entries(sections).map(([k,v])=>`<a href="${home}#${k}">${v}</a>`).join('')}</nav>
+<nav id="navigation" aria-label="${t('Main navigation','منوی اصلی')}">${(path?Object.entries(sections):[['achievements',t('Achievements','دستاوردها')],...Object.entries(sections)]).map(([k,v])=>`<a href="${home}#${k}">${v}</a>`).join('')}</nav>
 <a class="language" lang="${t('fa','en')}" href="${root}${fa?'':'fa/'}${path}index.html">${t('فارسی','English')}</a>
 </div></header>
 <script>
@@ -164,11 +165,11 @@ ${p.embed ? `<iframe class="pin-player" loading="lazy" title="${title}" src="htt
 ${p.embed ? `<div class="preview">${art(p,fa?'../':'./')}<b aria-hidden="true">▶</b></div>` : art(p,fa?'../':'./')}<div><small>${label(p.category)} ${detail?'↗':''}</small><h3>${title}</h3><p class="card-summary">${summary}</p></div></${tag}>`
   }).join('\n')
   const jobs=[
-    [t('Present','اکنون'),'Tezhoshan Digit Pro',t('Software development & graphic design','توسعهٔ نرم‌افزار و طراحی گرافیک')],
-    ['2025 – 2026','Dunya-e Moaser',t('Graphic & motion designer','طراح گرافیک و موشن')],
-    ['2024 – 2025','X-Technologies',t('Graphic designer','طراح گرافیک')],
-    ['2023 – 2024','Haqiqat Educational Center',t('Graphic design instructor','مدرس طراحی گرافیک')],
-    ['2021 – 2024',t('Kabul University','دانشگاه کابل'),t('Bachelor’s degree in Computer Science','لیسانس کمپیوتر ساینس')]
+    [t('Present','اکنون'),'Tezhoshan Digit Pro',t('Software development & graphic design','توسعهٔ نرم‌افزار و طراحی گرافیک'),t('Contribute to web and application development using JavaScript, React, Node.js and Laravel, alongside digital design and cohesive visual assets.','همکاری در توسعهٔ وب‌سایت و اپلیکیشن با JavaScript، React، Node.js و Laravel، در کنار دیزاین دیجیتال و هویت بصری.')],
+    ['2025 – 2026','Dunya-e Moaser',t('Graphic & motion designer','طراح گرافیک و موشن'),t('Created brand identity materials, social media campaigns, print designs and motion graphics.','ساخت مواد هویت بصری، کمپین‌های شبکه‌های اجتماعی، طرح‌های چاپی و موشن گرافیک.')],
+    ['2024 – 2025','X-Technologies',t('Graphic designer','طراح گرافیک'),t('Developed logo concepts, typography and color systems for consistent business communication.','توسعهٔ طرح لوگو، تایپوگرافی و سیستم رنگ برای ارتباط بصری منسجم کسب‌وکارها.')],
+    ['2023 – 2024','Haqiqat Educational Center',t('Graphic design instructor','مدرس طراحی گرافیک'),t('Taught Adobe Creative Suite, layout, color, composition and visual identity through practical exercises.','آموزش Adobe Creative Suite، چیدمان، رنگ، ترکیب‌بندی و هویت بصری با تمرین‌های عملی.')],
+    ['2021 – 2024',t('Kabul University','دانشگاه کابل'),t('Bachelor’s degree in Computer Science','لیسانس کمپیوتر ساینس'),t('Studies in software engineering, data structures, web technologies and database design.','تحصیل در مهندسی نرم‌افزار، ساختمان داده، تکنالوژی وب و طراحی دیتابیس.')]
   ]
   page('',name+' | '+t('Brand Designer & Software Engineer in Kabul, Afghanistan','طراح گرافیک و مهندس نرم‌افزار در کابل، افغانستان'),desc,`
 <section class="hero">
@@ -180,8 +181,11 @@ ${p.embed ? `<div class="preview">${art(p,fa?'../':'./')}<b aria-hidden="true">�
 <p>${role}</p>
 <small>${t('Personal portfolio','پورتفولیوی شخصی')} <i></i> ${t('Kabul, Afghanistan','کابل، افغانستان')}</small>
 <div class="links"><a class="btn" href="#work">${t('View projects','دیدن نمونه‌کارها')} ↓</a>
-<a class="btn outline" download="Mohammad-Sajad-Noori-CV.pdf" href="${fa?'../':'./'}Mohammad%20Sajad%20Noori%20-%20CV%20(2).pdf">${t('Download CV','دانلود رزومه')} ↓</a></div></div>
+<a class="btn outline" download="Mohammad-Sajad-Noori-CV.pdf" href="${fa?'../':'./'}Mohammad%20Sajad%20Noori%20-%20CV%20(2).pdf">${t('Download CV','دانلود رزومه')} ↓</a>
+<a class="btn outline" href="#achievements">${t('My achievements','دستاوردهای من')} ↓</a></div></div>
 </section>
+
+${achievementSection(t,prefix,{total:work.length,design:work.filter(p=>designTypes.has(p.category)).length,development:work.filter(p=>!designTypes.has(p.category)).length})}
 
 
 
@@ -207,7 +211,8 @@ ${[
  t('Workflow automation with n8n and AI tools','خودکارسازی کارهای تکراری با n8n و ابزارهای هوش مصنوعی')
 ].map((x,i)=>`<div class="service"><small dir="ltr">0${i+1}</small><h3>${x}</h3></div>`).join('')}</div></section>
 <section id="experience"><small>04 / ${sections.experience}</small><h2>${t('Experience & education','سوابق کاری و تحصیلات')}</h2>
-${jobs.map(([year,company,job])=>`<div class="row"><small dir="ltr">${year}</small><h3>${company}</h3><span>${job}</span></div>`).join('')}</section>
+${jobs.map(([year,company,job,detail])=>`<div class="row career-row"><small dir="ltr">${year}</small><h3>${company}</h3><span>${job}</span><p class="career-detail">${detail}</p></div>`).join('')}
+${learningSection(t,prefix)}</section>
 <section class="reviews" id="reviews"><small>${t('Client feedback','نظر مشتریان')}</small><h2>${t('Testimonials','دیدگاه مشتریان')}</h2>
 <div class="slides track" role="group" tabindex="0" aria-label="${sections.reviews}">${reviews.map(([author,quote])=>`<figure lang="en" dir="ltr"><blockquote>${esc(quote)}</blockquote><figcaption>${esc(author)}</figcaption></figure>`).join('')}</div>
 <div class="controls" hidden><button aria-label="${t('Previous','قبلی')}">${t('←','→')}</button><output dir="ltr"></output><button aria-label="${t('Next','بعدی')}">${t('→','←')}</button></div>${feedbackForm(t,email)}</section>
