@@ -2,6 +2,8 @@ const fs=require('node:fs'), path=require('node:path')
 const {pathToFileURL}=require('node:url')
 const {spawn}=require('node:child_process')
 const assert=require('node:assert/strict')
+const {analytics}=require('./achievements.cjs')
+assert(analytics.monthlyViews>0 && analytics.pins>0 && analytics.saves>=0)
 const {makePortfolioDraft}=require('./assets/js/contact.js')
 const sample={name:'Test Visitor',email:'visitor@example.com',service:'Branding',message:'A project & a test?'}
 const emailDraft=new URL(makePortfolioDraft({kind:'project',channel:'email',recipient:'mohammadsajadnoori3@gmail.com',subject:'Test',fields:sample,lang:'en'}))
@@ -22,6 +24,13 @@ for(const [,dir] of pages){
   assert.equal(html.match(/<h1\b/g)?.length,1)
   const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1])
   assert.equal(new Set(ids).size,ids.length,'duplicate element ids in '+dir)
+  if(dir===''||dir==='fa/'){
+    assert.equal((html.match(/class="impact-stat"/g)||[]).length,4)
+    assert.equal((html.match(/class="milestone"/g)||[]).length,3)
+    assert.equal((html.match(/class="proof-card"/g)||[]).length,3)
+    assert.equal((html.match(/class="course-card"/g)||[]).length,4)
+    assert(ids.includes('achievements')&&ids.includes('education-and-training'))
+  }
   JSON.parse(html.match(/application\/ld\+json">([^<]+)/)[1])
   for(const [,url] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
     if(/^(https:|tel:|mailto:)/.test(url))continue
