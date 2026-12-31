@@ -172,13 +172,13 @@ ${p.embed ? `<div class="preview">${art(p,fa?'../':'./')}<b aria-hidden="true">�
     ['2021 – 2024',t('Kabul University','دانشگاه کابل'),t('Bachelor’s degree in Computer Science','لیسانس کمپیوتر ساینس'),t('Studies in software engineering, data structures, web technologies and database design.','تحصیل در مهندسی نرم‌افزار، ساختمان داده، تکنالوژی وب و طراحی دیتابیس.')]
   ]
   page('',name+' | '+t('Brand Designer & Software Engineer in Kabul, Afghanistan','طراح گرافیک و مهندس نرم‌افزار در کابل، افغانستان'),desc,`
-<section class="hero">
-<div class="portrait"><img src="${fa?'../':'./'}${photo}" width="1083" height="1452" fetchpriority="high" decoding="async" alt="${name}">
-<svg class="code" aria-hidden="true" viewBox="0 0 80 64"><rect x="3" y="3" width="74" height="58" rx="7"/><path d="M3 16H77M11 10h1m6 0h1m6 0h1M28 29l-10 9 10 9M52 29l10 9-10 9M44 25l-8 26"/></svg>
-<svg class="pen" aria-hidden="true" viewBox="0 0 64 64"><path d="M5 5l40 9 8 23-16 16-23-8ZM5 5l19 19M33 57l24-24 5 5-24 24Z"/><circle cx="28" cy="28" r="6"/></svg>
-</div><div class="intro">
-<h1 aria-label="${name}">${t('Sajad','سجاد')} <span>${t('Noori','نوری')}</span><b>.</b></h1>
-<p>${role}</p>
+<section class="hero brand-hero" aria-label="${t('Introduction','معرفی')}">
+<div class="portrait"><img src="${fa?'../':'./'}${photo}" width="800" height="800" fetchpriority="high" decoding="async" alt="${name}"></div>
+<div class="intro">
+<div class="hero-brand"><span class="hero-mark" aria-hidden="true"><svg viewBox="0 0 104 64"><path fill="var(--sea)" d="M0 32 34 2 43 12 20 32 43 52 34 62ZM65 12 74 2 104 32 74 62 65 52 84 32Z"/><path fill="var(--paper)" d="M42 62 56 2h12L54 62z"/><rect fill="var(--sun)" x="90" y="2" width="10" height="10"/></svg></span><span dir="ltr">NOORI CREATIVE</span></div>
+<h1 aria-label="${name}">${t('M. Sajad','محمد سجاد')} <span>${t('Noori','نوری')}</span><b>.</b></h1>
+<p class="hero-role">${role}</p>
+<p class="hero-tagline">${t('Engineering precise systems. Designing meaningful brands.','ساخت سیستم‌های دقیق، طراحی برندهای معنادار.')}</p>
 <small>${t('Personal portfolio','پورتفولیوی شخصی')} <i></i> ${t('Kabul, Afghanistan','کابل، افغانستان')}</small>
 <div class="links"><a class="btn" href="#work">${t('View projects','دیدن نمونه‌کارها')} ↓</a>
 <a class="btn outline" download="Mohammad-Sajad-Noori-CV.pdf" href="${fa?'../':'./'}Mohammad%20Sajad%20Noori%20-%20CV%20(2).pdf">${t('Download CV','دانلود رزومه')} ↓</a>
@@ -295,6 +295,6 @@ filters.addEventListener('click',event=>{
 search.addEventListener('input',()=>{visible=12;renderProjects()})
 more.addEventListener('click',()=>{visible+=12;renderProjects()})
 renderProjects()
-</script>`,{'@type':'ProfilePage',mainEntity:person})
+</script>`,{'@type':'ProfilePage',mainEntity:person},'assets/images/noori-creative-cover.webp')
 }
 fs.writeFileSync('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(url=>`  <url><loc>${url}</loc></url>`).join('\n')+'\n</urlset>\n')
