@@ -377,3 +377,58 @@ figcaption{font-weight:700}
 .card .cover[src*=pins]{object-fit:contain;aspect-ratio:1;background:#e7f3f4}
 .detail .cover[src*=pins]{max-height:80vh;object-fit:contain;background:transparent}
 .pin-player{display:block;width:min(100%,360px);height:610px;border:0;margin:24px auto}
+
+/* Portfolio gallery: visible projects, accessible filtering and progressive reveal. */
+.skip-link{position:absolute;inset-inline-start:12px;top:-70px;z-index:999;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:8px}
+.skip-link:focus{top:12px}
+#home,section[id],#contact,#project-form,#feedback{scroll-margin-top:90px}
+#work .work-intro{margin:-12px 0 26px;max-width:74ch}
+.work-toolbar,.work-grid,.work-more,#work .work-empty{grid-column:1/-1;min-width:0}
+.work-toolbar{display:grid;gap:18px;margin-block:12px 26px;align-items:end}
+.work-toolbar .filters{margin:0;display:flex;gap:8px;flex-wrap:wrap}
+.work-toolbar .filters button{min-height:44px;padding:7px 14px;border:var(--rule);border-radius:24px;text-align:center}
+.work-toolbar .filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.project-search{display:grid;gap:6px;font-weight:600;font-size:.9rem;width:min(100%,430px)}
+.project-count{font-size:.9rem;font-weight:600;min-height:1.5em;color:var(--ink)}
+#work .work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
+#work .work-grid .card{grid-column:auto;min-width:0;display:block;border:var(--rule);border-radius:14px;overflow:hidden;background:#fff;align-self:stretch}
+#work .work-grid .card>div:not(.preview):not(.art){padding:0 16px 18px}
+#work .work-grid .card .cover,#work .work-grid .card .art{border-radius:0;aspect-ratio:1;display:grid;width:100%;height:auto}
+#work .work-grid .card .cover{background:#e7f3f4;object-fit:contain}
+#work .work-grid .card .preview{overflow:hidden}
+#work .card-summary{font-weight:400;font-size:.89rem;line-height:1.5;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.work-more{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:24px}
+.work-more .btn{min-height:44px}
+.work-empty{padding:20px 0}
+.project-actions{margin:10px 0 24px}
+
+/* Honest, static contact and feedback: drafts open in the visitor's apps. */
+.contact-summary,.project-inquiry,.contact-social{grid-column:4/-1;min-width:0}
+.contact-summary>p{max-width:64ch}
+.contact-methods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0 10px}
+.contact-method{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;border:var(--rule);border-radius:12px;padding:16px;background:#fff;color:var(--ink);min-width:0}
+.contact-method small{grid-column:1/-1;color:var(--ink)}
+.contact-method strong{font-size:clamp(13px,1.48vw,18px);overflow-wrap:anywhere;min-width:0;line-height:1.5}
+.contact-method span{font-size:22px;color:var(--ink);font-weight:700}
+.contact-method:hover{background:rgb(1 180 186 / 10%);text-decoration:none}
+.location-line{font-size:.9em}
+.project-inquiry,.feedback-box{padding:clamp(20px,3vw,32px);border:var(--rule);border-radius:16px;background:#fff;color:var(--ink);margin-block:24px;min-width:0}
+.feedback-box{grid-column:4/-1;display:grid;gap:16px}
+.feedback-box p,.form-intro{margin:10px 0 16px;font-size:1rem;line-height:1.65}
+.site-form{display:grid;gap:16px;min-width:0;max-width:100%}
+.form-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.site-form label{display:grid;gap:6px;font-weight:600;font-size:.93rem;min-width:0}
+.site-form :is(input:not([type=checkbox]),select,textarea),.project-search input{background:var(--paper);border:1px solid rgb(1 64 109 / 40%);border-radius:8px;padding:12px 14px;color:var(--ink);width:100%;min-width:0;font:inherit;min-height:44px}
+.site-form textarea{resize:vertical}
+.site-form input[type=email]{direction:ltr;text-align:start}
+.site-form .consent{display:flex;gap:10px;align-items:flex-start;line-height:1.5}
+.consent input{margin-top:5px;accent-color:var(--ink);flex:0 0 auto}
+.form-actions{display:flex;gap:14px;flex-wrap:wrap}
+.site-form .btn{min-height:44px;justify-self:start;text-align:center;border:1px solid var(--ink);padding:11px 20px}
+.site-form .btn.outline{border-radius:40px}
+.site-form .form-note{font-size:.83rem;line-height:1.55;margin:0;color:var(--ink);max-width:65ch;font-weight:400}
+.contact-social{margin-top:12px}
+@media(max-width:960px){#work .work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.contact-methods{grid-template-columns:1fr}}
+@media(max-width:760px){.contact-summary,.project-inquiry,.feedback-box,.contact-social{grid-column:1/-1}.work-toolbar .filters button{font-size:.85rem;min-height:42px;padding:6px 11px}.form-pair{grid-template-columns:1fr}.project-inquiry,.feedback-box{padding:20px}.contact-methods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){#work .work-grid{grid-template-columns:minmax(0,1fr)}.contact-methods{grid-template-columns:1fr}.form-actions .btn{width:100%}.work-more .btn{width:100%;text-align:center}}
+@media(max-width:760px){.work-toolbar .filters{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;padding-block:5px 10px}.work-toolbar .filters button{flex:0 0 auto;white-space:nowrap;scroll-snap-align:start}}

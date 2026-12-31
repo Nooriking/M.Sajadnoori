@@ -2,10 +2,26 @@ const fs=require('node:fs'), path=require('node:path')
 const {pathToFileURL}=require('node:url')
 const {spawn}=require('node:child_process')
 const assert=require('node:assert/strict')
+const {makePortfolioDraft}=require('./assets/js/contact.js')
+const sample={name:'Test Visitor',email:'visitor@example.com',service:'Branding',message:'A project & a test?'}
+const emailDraft=new URL(makePortfolioDraft({kind:'project',channel:'email',recipient:'mohammadsajadnoori3@gmail.com',subject:'Test',fields:sample,lang:'en'}))
+assert.equal(emailDraft.protocol,'mailto:')
+assert(emailDraft.searchParams.get('body').includes(sample.message))
+const whatsappDraft=new URL(makePortfolioDraft({kind:'project',channel:'whatsapp',recipient:'mohammadsajadnoori3@gmail.com',subject:'Test',fields:sample,lang:'en'}))
+assert.equal(whatsappDraft.origin,'https://wa.me')
+assert.equal(whatsappDraft.pathname,'/93744442863')
+assert(whatsappDraft.searchParams.get('text').includes('Requested service: Branding'))
+const feedbackDraft=new URL(makePortfolioDraft({kind:'feedback',channel:'email',recipient:'mohammadsajadnoori3@gmail.com',subject:'Feedback',fields:{name:'Test',message:'Nice work'},lang:'en'}))
+assert(feedbackDraft.searchParams.get('body').includes('Consent to publish after review: No'))
+const faDraft=new URL(makePortfolioDraft({kind:'feedback',channel:'email',recipient:'mohammadsajadnoori3@gmail.com',subject:'نظر',fields:{name:'آزمایش',message:'نظر آزمایشی',publish:'yes'},lang:'fa'}))
+assert(faDraft.searchParams.get('body').includes('رضایت برای نشر پس از بررسی: بلی'))
+console.log('Contact and feedback draft generation OK (4 cases; no messages sent)')
 const pages=[...fs.readFileSync('sitemap.xml','utf8').matchAll(/<loc>https:\/\/nooriking.github.io\/M.Sajadnoori\/([^<]*)<\/loc>/g)]
 for(const [,dir] of pages){
   const html=fs.readFileSync(dir+'index.html','utf8')
   assert.equal(html.match(/<h1\b/g)?.length,1)
+  const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1])
+  assert.equal(new Set(ids).size,ids.length,'duplicate element ids in '+dir)
   JSON.parse(html.match(/application\/ld\+json">([^<]+)/)[1])
   for(const [,url] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
     if(/^(https:|tel:|mailto:)/.test(url))continue
@@ -59,12 +75,20 @@ async function test(){
       const ok=[...document.querySelectorAll('[data-filter]')].every(b=>{
         b.click()
         const cards=[...document.querySelectorAll('.card:not([hidden])')]
-        return cards.length && cards.every(c=>b.dataset.filter==='all'||c.dataset.type===b.dataset.filter)
+        return cards.length && cards.every(c=>b.dataset.filter==='all'||c.dataset.type===b.dataset.filter||c.dataset.group===b.dataset.filter)
       })
       document.querySelector('[data-filter]').click()
+      const initial=document.querySelectorAll('#work .card:not([hidden])').length
+      document.querySelector('#show-more').click()
+      if(document.querySelectorAll('#work .card:not([hidden])').length<=initial)throw Error('Show more')
+      const input=document.querySelector('#project-search')
+      input.value='not-a-real-project-xyz';input.dispatchEvent(new Event('input'))
+      if(document.querySelector('#work-empty').hidden || document.querySelectorAll('#work .card:not([hidden])').length)throw Error('Search empty state')
+      input.value='';input.dispatchEvent(new Event('input'))
+      for(const id of ['project-form','feedback-form'])if(!document.querySelector('#'+id))throw Error(id+' missing')
       document.documentElement.style.scrollBehavior='auto'
       if(document.querySelector('.portrait').getBoundingClientRect().bottom>document.querySelector('h1').getBoundingClientRect().top)throw Error('Portrait order')
-      for(const id of ['work','services','reviews']){
+      for(const id of ['services','reviews']){
         const track=document.querySelector('#'+id+' .track')
         track.style.scrollBehavior='auto'
         const [prev,next]=track.nextElementSibling.querySelectorAll('button')
