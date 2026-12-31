@@ -1,5 +1,262 @@
 [
   {
+    "id": "pin-swiss-typography",
+    "category": "tips",
+    "en": [
+      "Minimal typography",
+      "Three practical rules for a clear typographic hierarchy: limit typefaces, vary scale, and use alignment and spacing."
+    ],
+    "fa": [
+      "تایپوگرافی مینیمال",
+      "سه اصل برای سلسله‌مراتب خوانا: فونت محدود، اندازه‌های مشخص و فاصله‌گذاری منظم."
+    ],
+    "image": "assets/pins/pin-swiss-typography.webp",
+    "url": "https://www.pinterest.com/pin/1010073022700885983/",
+    "width": 867,
+    "height": 1300
+  },
+  {
+    "id": "pin-swiss-contrast",
+    "category": "tips",
+    "en": [
+      "Contrast in graphic design",
+      "An educational Swiss-design poster demonstrating color, scale and weight as ways to guide attention."
+    ],
+    "fa": [
+      "کنتراست در دیزاین",
+      "پوستر آموزشی به سبک سوئیسی برای استفاده از رنگ، اندازه و وزن در هدایت توجه."
+    ],
+    "image": "assets/pins/pin-swiss-contrast.webp",
+    "url": "https://www.pinterest.com/pin/1010073022700885985/",
+    "width": 867,
+    "height": 1300
+  },
+  {
+    "id": "pin-swiss-personal-brand",
+    "category": "tips",
+    "en": [
+      "Personal branding system",
+      "A concise guide to consistent identity, voice and recognizable proof of work."
+    ],
+    "fa": [
+      "سیستم برند شخصی",
+      "راهنمای کوتاه هویت منظم، صدای مشخص و نمایش نمونه‌کارهای واقعی."
+    ],
+    "image": "assets/pins/pin-swiss-personal-brand.webp",
+    "url": "https://www.pinterest.com/pin/1010073022700885989/",
+    "width": 867,
+    "height": 1300
+  },
+  {
+    "id": "pin-brand-refresh",
+    "category": "tips",
+    "en": [
+      "Three signs your brand needs a refresh",
+      "A graphic design checklist about visual consistency, message clarity and an up-to-date identity."
+    ],
+    "fa": [
+      "سه نشانهٔ نیاز به ریبرندینگ",
+      "چک‌لیست دیزاین برای هماهنگی بصری، پیام روشن و هویت به‌روز."
+    ],
+    "image": "assets/pins/pin-brand-refresh.webp",
+    "url": "https://www.pinterest.com/pin/1010073022700885713/",
+    "width": 867,
+    "height": 1300
+  },
+  {
+    "id": "pin-marifat-campaign",
+    "category": "poster",
+    "en": [
+      "Marifat Academy campaign",
+      "Social media advertising design presenting the online academy’s learning services."
+    ],
+    "fa": [
+      "کمپین آکادمی معرفت",
+      "دیزاین تبلیغاتی شبکه‌های اجتماعی برای معرفی خدمات آموزشی آنلاین آکادمی."
+    ],
+    "image": "assets/pins/pin-marifat-campaign.webp",
+    "url": "https://www.pinterest.com/pin/1010073022700786573/",
+    "width": 1000,
+    "height": 1250
+  },
+  {
+    "id": "pin-noori-cinematic-reveal",
+    "category": "video",
+    "en": [
+      "Noori Creative cinematic brand reveal",
+      "An eight-second logo animation exploring geometric motion and a minimal technology aesthetic."
+    ],
+    "fa": [
+      "موشن لوگوی سینمایی نوری کریتیو",
+      "لوگو انیمیشن هشت‌ثانیه‌ای با حرکت هندسی و زبان بصری مینیمال."
+    ],
+    "image": "assets/pins/pin-noori-cinematic-reveal.webp",
+    "url": "https://www.pinterest.com/pin/1010073022700786140/",
+    "embed": "1010073022700786140",
+    "width": 1000,
+    "height": 1000
+  },
+  {
+    "id": "pin-travel-facebook-cover",
+    "category": "poster",
+    "en": [
+      "Afghanistan Travel Planner cover",
+      "A Facebook cover design for the travel brand."
+    ],
+    "fa": [
+      "کاور افغانستان تراول پلنر",
+      "طرح کاور فیسبوک برای برند سیاحتی."
+    ],
+    "image": "assets/pins/pin-travel-facebook-cover.webp",
+    "url": "https://www.pinterest.com/pin/1010073022700672768/",
+    "width": 1000,
+    "height": 563
+  },
+  {
+    "id": "pin-travel-palette",
+    "category": "logo",
+    "en": [
+      "Afghanistan Travel Planner palette",
+      "A visual identity color palette presented as a compact brand reference."
+    ],
+    "fa": [
+      "پالت رنگ افغانستان تراول پلنر",
+      "مرجع رنگ‌های هویت بصری برند سیاحتی."
+    ],
+    "image": "assets/pins/pin-travel-palette.webp",
+    "url": "https://www.pinterest.com/pin/1010073022700672743/",
+    "width": 1000,
+    "height": 1000
+  },
+  {
+    "id": "pin-noori-creative-identity",
+    "category": "logo",
+    "en": [
+      "Noori Creative visual identity",
+      "Minimal logo and visual identity concept for the creative studio."
+    ],
+    "fa": [
+      "هویت بصری نوری کریتیو",
+      "طرح مینیمال لوگو و هویت بصری استودیوی خلاقیت."
+    ],
+    "image": "assets/pins/pin-noori-creative-identity.webp",
+    "url": "https://www.pinterest.com/pin/1010073022697412663/",
+    "width": 1000,
+    "height": 667
+  },
+  {
+    "id": "pin-taq-zafar",
+    "category": "poster",
+    "en": [
+      "Taq-e Zafar heritage poster",
+      "A minimalist poster inspired by the historic landmark in Paghman, Afghanistan."
+    ],
+    "fa": [
+      "پوستر طاق ظفر",
+      "بازآفرینی مینیمال نشان تاریخی طاق ظفر در پغمان افغانستان."
+    ],
+    "image": "assets/pins/pin-taq-zafar.webp",
+    "url": "https://www.pinterest.com/pin/1010073022697721804/",
+    "width": 868,
+    "height": 1300
+  },
+  {
+    "id": "pin-swiss-style-poster",
+    "category": "poster",
+    "en": [
+      "Swiss-style graphic poster",
+      "An editorial layout exercise exploring Swiss typography and visual composition."
+    ],
+    "fa": [
+      "پوستر سبک سوئیسی",
+      "تمرین چیدمان و ترکیب‌بندی گرافیک به سبک سوئیسی."
+    ],
+    "image": "assets/pins/pin-swiss-style-poster.webp",
+    "url": "https://www.pinterest.com/pin/1010073022697810638/",
+    "width": 917,
+    "height": 1300
+  },
+  {
+    "id": "pin-free-design-tools",
+    "category": "tips",
+    "en": [
+      "Free tools for designers",
+      "An educational visual about approachable tools for design and productivity."
+    ],
+    "fa": [
+      "ابزارهای رایگان برای دیزاینران",
+      "محتوای آموزشی دربارهٔ ابزارهای در دسترس برای دیزاین و بهره‌وری."
+    ],
+    "image": "assets/pins/pin-free-design-tools.webp",
+    "url": "https://www.pinterest.com/pin/1010073022698026524/",
+    "width": 867,
+    "height": 1300
+  },
+  {
+    "id": "pin-design-resources",
+    "category": "tips",
+    "en": [
+      "Free design resources",
+      "An infographic on resources for icons, fonts, palettes, mockups and visual inspiration."
+    ],
+    "fa": [
+      "منابع رایگان دیزاین",
+      "اینفوگرافیک منابع آیکن، فونت، پالت رنگ، ماکاپ و ایده‌گیری بصری."
+    ],
+    "image": "assets/pins/pin-design-resources.webp",
+    "url": "https://www.pinterest.com/pin/1010073022697533521/",
+    "width": 1000,
+    "height": 1254
+  },
+  {
+    "id": "pin-ten-creative-steps",
+    "category": "tips",
+    "en": [
+      "Ten steps to be more creative",
+      "An educational poster offering practical ways to build creative habits."
+    ],
+    "fa": [
+      "ده گام برای خلاق‌تر شدن",
+      "پوستر آموزشی راه‌های عملی برای تقویت عادت‌های خلاقانه."
+    ],
+    "image": "assets/pins/pin-ten-creative-steps.webp",
+    "url": "https://www.pinterest.com/pin/1010073022697422737/",
+    "width": 1000,
+    "height": 1250
+  },
+  {
+    "id": "pin-design-basics",
+    "category": "tips",
+    "en": [
+      "What is design?",
+      "A visual introduction to balance, contrast, layout and visual communication."
+    ],
+    "fa": [
+      "دیزاین چیست؟",
+      "معرفی بصری تعادل، کنتراست، چیدمان و ارتباط تصویری."
+    ],
+    "image": "assets/pins/pin-design-basics.webp",
+    "url": "https://www.pinterest.com/pin/1010073022697409771/",
+    "width": 1000,
+    "height": 1250
+  },
+  {
+    "id": "pin-designer-roadmap",
+    "category": "tips",
+    "en": [
+      "Steps to become a designer",
+      "A step-by-step visual roadmap covering design foundations, typography, branding and portfolio development."
+    ],
+    "fa": [
+      "مراحل تبدیل شدن به دیزاینر",
+      "نقشه راه تصویری اصول دیزاین، تایپوگرافی، برندینگ و پورتفولیو."
+    ],
+    "image": "assets/pins/pin-designer-roadmap.webp",
+    "url": "https://www.pinterest.com/pin/1010073022696628534/",
+    "width": 1000,
+    "height": 1000
+  },
+  {
     "id": "pin-travel",
     "category": "logo",
     "en": [
@@ -11,7 +268,9 @@
       "ترکیب کوه و مسافر در یک نشان سبز"
     ],
     "image": "assets/pins/pin-travel.jpg",
-    "url": "https://www.pinterest.com/pin/1010073022700672734/"
+    "url": "https://www.pinterest.com/pin/1010073022700672734/",
+    "width": 736,
+    "height": 736
   },
   {
     "id": "pin-noori-motion",
@@ -26,7 +285,9 @@
     ],
     "image": "assets/pins/pin-noori.jpg",
     "url": "https://www.pinterest.com/pin/1010073022700791599/",
-    "embed": "1010073022700791599"
+    "embed": "1010073022700791599",
+    "width": 735,
+    "height": 490
   },
   {
     "id": "pin-cola",
@@ -40,7 +301,9 @@
       "Super Cola",
       "Ice Cold Refreshment"
     ],
-    "url": "https://www.pinterest.com/pin/1010073022696464082/"
+    "url": "https://www.pinterest.com/pin/1010073022696464082/",
+    "width": 736,
+    "height": 1103
   },
   {
     "id": "pin-arvin",
@@ -54,7 +317,9 @@
       "نسخه‌های روشن و تیرهٔ لوگو"
     ],
     "image": "assets/pins/pin-arvin.jpg",
-    "url": "https://www.pinterest.com/pin/e1_AfqPShzHyulvLoTsFNFUW1z1L6_u_Rz0U7UHaLdMec1coYtWgCkeFQ/"
+    "url": "https://www.pinterest.com/pin/e1_AfqPShzHyulvLoTsFNFUW1z1L6_u_Rz0U7UHaLdMec1coYtWgCkeFQ/",
+    "width": 736,
+    "height": 736
   },
   {
     "id": "pin-iphone",
@@ -68,7 +333,9 @@
       "iPhone",
       "iPhone advertising poster"
     ],
-    "url": "https://www.pinterest.com/pin/1010073022696879707/"
+    "url": "https://www.pinterest.com/pin/1010073022696879707/",
+    "width": 736,
+    "height": 920
   },
   {
     "id": "pin-pixelcode",
@@ -82,7 +349,9 @@
       "کلاه فارغ‌التحصیلی با جزئیات پیکسلی"
     ],
     "image": "assets/pins/pin-pixelcode.jpg",
-    "url": "https://www.pinterest.com/pin/e1_AfqPShxQKPyiK_wytspdh4qUBctTYv3GBUgw-IOAbIeH3P3-mJGQcg/"
+    "url": "https://www.pinterest.com/pin/e1_AfqPShxQKPyiK_wytspdh4qUBctTYv3GBUgw-IOAbIeH3P3-mJGQcg/",
+    "width": 736,
+    "height": 736
   },
   {
     "id": "pin-creativity",
@@ -96,7 +365,9 @@
       "Creativity in design",
       "Graphic design poster"
     ],
-    "url": "https://www.pinterest.com/pin/1010073022696808289/"
+    "url": "https://www.pinterest.com/pin/1010073022696808289/",
+    "width": 736,
+    "height": 736
   },
   {
     "id": "pin-water",
@@ -111,7 +382,9 @@
     ],
     "image": "assets/pins/pin-water.jpg",
     "url": "https://www.pinterest.com/pin/1010073022700015432/",
-    "embed": "1010073022700015432"
+    "embed": "1010073022700015432",
+    "width": 736,
+    "height": 1308
   },
   {
     "id": "pin-tezhoshan",
@@ -125,7 +398,9 @@
       "طرح دو روی کارت ویزیت"
     ],
     "image": "assets/pins/pin-tezhoshan.jpg",
-    "url": "https://www.pinterest.com/pin/1010073022697779026/"
+    "url": "https://www.pinterest.com/pin/1010073022697779026/",
+    "width": 735,
+    "height": 481
   },
   {
     "id": "pin-friday",
@@ -139,7 +414,9 @@
       "Jummah Mubarak",
       "Friday greeting"
     ],
-    "url": "https://www.pinterest.com/pin/1010073022695842263/"
+    "url": "https://www.pinterest.com/pin/1010073022695842263/",
+    "width": 736,
+    "height": 920
   },
   {
     "id": "pin-process",
@@ -153,7 +430,9 @@
       "مسیر آبی مراحل اینفوگرافیک را به هم وصل می‌کند"
     ],
     "image": "assets/pins/pin-process.jpg",
-    "url": "https://www.pinterest.com/pin/e1_AfqPShyx2JicNzqIhR-0Oe5QS3lCiBZe8yY_fZS2Vk-dWQqxTiIogQ/"
+    "url": "https://www.pinterest.com/pin/e1_AfqPShyx2JicNzqIhR-0Oe5QS3lCiBZe8yY_fZS2Vk-dWQqxTiIogQ/",
+    "width": 736,
+    "height": 983
   },
   {
     "id": "pin-opportunity",
@@ -167,7 +446,9 @@
       "دروازه‌ای روشن میان کلیدهای کیبورد"
     ],
     "image": "assets/pins/pin-opportunity.jpg",
-    "url": "https://www.pinterest.com/pin/1010073022697635525/"
+    "url": "https://www.pinterest.com/pin/1010073022697635525/",
+    "width": 735,
+    "height": 922
   },
   {
     "id": "pin-marifat",
@@ -181,6 +462,8 @@
       "کتاب باز زیر حرف M"
     ],
     "image": "assets/pins/pin-marifat.jpg",
-    "url": "https://www.pinterest.com/pin/1010073022700752450/"
+    "url": "https://www.pinterest.com/pin/1010073022700752450/",
+    "width": 736,
+    "height": 736
   }
 ]
