@@ -25,6 +25,8 @@ for(const [,dir] of pages){
   const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1])
   assert.equal(new Set(ids).size,ids.length,'duplicate element ids in '+dir)
   if(dir===''||dir==='fa/'){
+    assert(html.includes('class="hero brand-hero"') && html.includes('width="800" height="800"'));
+    assert(html.includes('assets/images/noori-creative-cover.webp'));
     assert.equal((html.match(/class="impact-stat"/g)||[]).length,4)
     assert.equal((html.match(/class="milestone"/g)||[]).length,3)
     assert.equal((html.match(/class="proof-card"/g)||[]).length,3)
@@ -96,7 +98,7 @@ async function test(){
       input.value='';input.dispatchEvent(new Event('input'))
       for(const id of ['project-form','feedback-form'])if(!document.querySelector('#'+id))throw Error(id+' missing')
       document.documentElement.style.scrollBehavior='auto'
-      if(document.querySelector('.portrait').getBoundingClientRect().bottom>document.querySelector('h1').getBoundingClientRect().top)throw Error('Portrait order')
+      if(innerWidth<=760 && document.querySelector('.portrait').getBoundingClientRect().bottom>document.querySelector('h1').getBoundingClientRect().top)throw Error('Portrait order')
       for(const id of ['services','reviews']){
         const track=document.querySelector('#'+id+' .track')
         track.style.scrollBehavior='auto'
@@ -116,7 +118,7 @@ async function test(){
       const image=await send('Page.captureScreenshot')
       fs.writeFileSync(path.join(process.argv[3],result.result.value[0]+width+id+'.png'),Buffer.from(image.data,'base64'))
     }
-    assert.deepEqual(result.result.value,[dir?'fa':'en',0,true,1083])
+    assert.deepEqual(result.result.value,[dir?'fa':'en',0,true,800])
   }
 }
 test().finally(()=>{clearTimeout(timer);browser.kill()})

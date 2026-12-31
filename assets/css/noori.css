@@ -482,3 +482,45 @@ html[dir=rtl] :is(.impact-stat,.milestone) strong{letter-spacing:normal;font-siz
 @media(max-width:960px){.impact-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.proof-grid,.milestone-grid{gap:10px}.proof-card,.milestone{padding:16px}}
 @media(max-width:760px){.learning-panel{grid-column:1/-1}.career-row .career-detail{margin:8px 0 0}.milestone-grid,.proof-grid{grid-template-columns:1fr}.milestone,.proof-card{padding:20px}.impact-stats{gap:10px}.impact-stat{padding:15px;min-height:145px}.impact-stat:first-child::after{width:16px;inset-inline-end:12px;top:14px}}
 @media(max-width:420px){.course-grid{grid-template-columns:1fr}.impact-stat{min-height:144px}.impact-stat strong{font-size:29px}.impact-stat h3{font-size:16px}.impact-stat p{font-size:.76rem}.impact-cta .btn{width:100%;text-align:center}}
+
+/* Personal brand cover: shared identity with the social banners.
+   Text remains live, accessible, and naturally reflows for both languages. */
+.hero.brand-hero{
+  position:relative;isolation:isolate;display:grid;
+  grid-template-columns:minmax(200px,.78fr) minmax(0,1.65fr);
+  align-items:center;gap:clamp(24px,5vw,65px);
+  margin-block:clamp(16px,3vw,32px) 0;
+  padding:clamp(26px,4vw,60px);background:var(--ink);color:var(--paper);
+  border:0;border-inline-start:6px solid var(--sea);overflow:hidden;
+}
+.hero.brand-hero .portrait{grid-column:auto;width:min(100%,290px);justify-self:center;background:none;isolation:auto}
+.hero.brand-hero .portrait:before,.hero.brand-hero .portrait:after{display:none}
+.hero.brand-hero .portrait img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;filter:none}
+.hero.brand-hero .intro{grid-column:auto;text-align:start;padding:0;min-width:0}
+.hero-brand{display:flex;align-items:center;gap:12px;letter-spacing:.12em;font:700 clamp(12px,1.5vw,16px)/1.4 Inter,Arial,sans-serif;color:var(--paper)}
+.hero-mark{width:47px;height:30px;display:inline-flex;flex:0 0 47px}
+.hero-mark svg{width:100%;height:100%}
+.hero.brand-hero .intro h1,.hero.brand-hero .intro h1:lang(fa){
+  font-family:var(--display);font-size:clamp(36px,5vw,74px);font-weight:700;
+  letter-spacing:-.045em;line-height:1.14;margin:15px 0 10px;overflow-wrap:normal;
+}
+html[dir=rtl] .hero.brand-hero .intro h1{letter-spacing:normal;line-height:1.4;font-size:clamp(32px,4.5vw,68px)}
+.hero.brand-hero h1 span:before{display:none}
+.hero.brand-hero .hero-role{font-size:clamp(18px,2.4vw,29px);font-weight:700;line-height:1.5;margin:0 0 8px}
+.hero.brand-hero .hero-tagline{font:400 clamp(15px,1.55vw,19px)/1.7 var(--display);margin:0 0 18px;max-width:56ch}
+.hero.brand-hero .intro small,.hero.brand-hero .links{justify-content:flex-start;gap:10px}
+.hero.brand-hero .intro small{margin-bottom:20px}
+.hero.brand-hero .btn{background:var(--paper);color:var(--ink);padding:12px 20px;border:1px solid var(--paper);border-radius:32px}
+.hero.brand-hero .btn.outline{background:transparent;color:var(--paper);border-color:var(--paper)}
+.hero.brand-hero .btn:hover,.hero.brand-hero .btn:focus-visible{background:var(--sea);color:var(--ink);border-color:var(--sea)}
+.hero.brand-hero :focus-visible{outline-color:var(--paper)}
+@media(max-width:760px){
+  .hero.brand-hero{grid-template-columns:1fr;gap:20px;padding:24px 18px 28px;border-inline-start-width:4px}
+  .hero.brand-hero .portrait{width:min(52vw,210px)}
+  .hero.brand-hero .intro{text-align:center}
+  .hero-brand,.hero.brand-hero .intro small,.hero.brand-hero .links{justify-content:center}
+  .hero.brand-hero .intro h1{font-size:clamp(32px,8.7vw,56px);margin:12px 0 6px}
+  html[dir=rtl] .hero.brand-hero .intro h1{font-size:clamp(29px,8vw,48px)}
+  .hero.brand-hero .hero-tagline{margin:0 auto 14px;text-wrap:balance}
+  .hero.brand-hero .btn{padding:10px 15px;font-size:13px;min-height:44px}
+}
