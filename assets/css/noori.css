@@ -409,6 +409,7 @@ figcaption{font-weight:700}
 .contact-method{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;border:var(--rule);border-radius:12px;padding:16px;background:#fff;color:var(--ink);min-width:0}
 .contact-method small{grid-column:1/-1;color:var(--ink)}
 .contact-method strong{font-size:clamp(13px,1.48vw,18px);overflow-wrap:anywhere;min-width:0;line-height:1.5}
+.contact-method[href^="mailto:"] strong{font-size:clamp(12px,1.18vw,15px);font-weight:700}
 .contact-method span{font-size:22px;color:var(--ink);font-weight:700}
 .contact-method:hover{background:rgb(1 180 186 / 10%);text-decoration:none}
 .location-line{font-size:.9em}
