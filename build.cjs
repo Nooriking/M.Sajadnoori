@@ -176,7 +176,7 @@ ${p.embed ? `<div class="preview">${art(p,fa?'../':'./')}<b aria-hidden="true">�
 <div class="portrait"><img src="${fa?'../':'./'}${photo}" width="800" height="800" fetchpriority="high" decoding="async" alt="${name}"></div>
 <div class="intro">
 <div class="hero-brand"><span class="hero-mark" aria-hidden="true"><svg viewBox="0 0 104 64"><path fill="var(--sea)" d="M0 32 34 2 43 12 20 32 43 52 34 62ZM65 12 74 2 104 32 74 62 65 52 84 32Z"/><path fill="var(--paper)" d="M42 62 56 2h12L54 62z"/><rect fill="var(--sun)" x="90" y="2" width="10" height="10"/></svg></span><span dir="ltr">NOORI CREATIVE</span></div>
-<h1 aria-label="${name}">${t('M. Sajad','محمد سجاد')} <span>${t('Noori','نوری')}</span><b>.</b></h1>
+<h1 aria-label="${name}">${t('Mohammad Sajad','محمد سجاد')} <span>${t('Noori','نوری')}</span><b>.</b></h1>
 <p class="hero-role">${role}</p>
 <p class="hero-tagline">${t('Engineering precise systems. Designing meaningful brands.','ساخت سیستم‌های دقیق، طراحی برندهای معنادار.')}</p>
 <small>${t('Personal portfolio','پورتفولیوی شخصی')} <i></i> ${t('Kabul, Afghanistan','کابل، افغانستان')}</small>
