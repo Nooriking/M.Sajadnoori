@@ -25,6 +25,8 @@ for(const [,dir] of pages){
   const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1])
   assert.equal(new Set(ids).size,ids.length,'duplicate element ids in '+dir)
   if(dir===''||dir==='fa/'){
+    const heading=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)[1].replace(/<[^>]+>/g,'').trim()
+    assert.equal(heading,dir?'محمد سجاد نوری.':'Mohammad Sajad Noori.','visible full name on '+(dir||'English homepage'))
     assert(html.includes('class="hero brand-hero"') && html.includes('width="800" height="800"'));
     assert(html.includes('assets/images/noori-creative-cover.webp'));
     assert.equal((html.match(/class="impact-stat"/g)||[]).length,4)
